@@ -1,0 +1,25 @@
+{
+  "name": "base-all-lob",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test:ho": "cypress run --spec 'cypress/e2e/HO/**/*.cy.js'",
+    "test:fld": "cypress run --spec 'cypress/e2e/FLD/**/*.cy.js'",
+    "test:pa": "cypress run --spec 'cypress/e2e/PA/**/*.cy.js'",
+    "report:html": "mochawesome-report-generator 'cypress/reports/*/html/.jsons/*.json' --reportDir 'cypress/reports' --reportFilename 'combined-test-results' --reportTitle 'All LOB Test Results'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^15.7.1",
+    "cypress-mochawesome-reporter": "^4.0.2",
+    "dotenv": "^17.2.3",
+    "mochawesome-report-generator": "^6.3.2"
+  }
+}

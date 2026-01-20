@@ -1,0 +1,28 @@
+{
+  "baseData": {
+    "propertyAddress": {
+      "street": "123 Main St",
+      "city": "Anytown",
+      "state": "FL",
+      "zipCode": "12345"
+    },
+    "propertyDetails": {
+      "floodZone": "AE",
+      "elevationCertificate": true,
+      "basement": false,
+      "yearBuilt": "1990",
+      "squareFootage": "2000"
+    },
+    "coverage": {
+      "buildingCoverage": "250000",
+      "contentsCoverage": "100000",
+      "additionalLivingExpense": "50000"
+    },
+    "contactInfo": {
+      "firstName": "John",
+      "lastName": "Doe",
+      "phone": "555-123-4567",
+      "email": "john.doe@example.com"
+    }
+  }
+}

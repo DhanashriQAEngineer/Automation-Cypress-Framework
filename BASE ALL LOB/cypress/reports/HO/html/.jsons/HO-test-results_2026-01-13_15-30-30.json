@@ -1,0 +1,107 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-01-13T09:58:25.296Z",
+    "end": "2026-01-13T10:00:30.832Z",
+    "duration": 125536,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "ba1ff873-92e5-4148-81e8-decf333c1e12",
+      "title": "",
+      "fullFile": "cypress\\e2e\\HO\\HO_Flow.cy.js",
+      "file": "cypress\\e2e\\HO\\HO_Flow.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "60022039-5a56-43f0-afca-1d69895dec10",
+          "title": "Homeowners (HO) Flow Tests",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Positive Test Case 1",
+              "fullTitle": "Homeowners (HO) Flow Tests Positive Test Case 1",
+              "timedOut": null,
+              "duration": 122255,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.log('Starting test case');\ncy.log('Test data:', testData);\n_CommonCompoPage.default.selectLOB('HO');\n_CommonCompoPage.default.clickStartSubmission();\n_HOPage.default.fillLandingPageDetails(testData);\n_HOPage.default.fillQuoteDetails();\n_HOPage.default.fillPolicyDetails(testData.application.policyDetails);\n_HOPage.default.fillPropertyAddress(testData.application.property);\n_HOPage.default.fillUnderwriterDetails(testData.quickQuoteRating);\n_HOPage.default.fillCoverageDetails(testData.quickQuoteRating);",
+              "err": {},
+              "uuid": "deecd3d4-61ec-4d33-b75a-deaa2cbf39d4",
+              "parentUUID": "60022039-5a56-43f0-afca-1d69895dec10",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "deecd3d4-61ec-4d33-b75a-deaa2cbf39d4"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 122255,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "HO-test-results",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress\\reports\\HO\\html\\.jsons",
+        "reportFilename": "HO-test-results",
+        "overwrite": false,
+        "html": false,
+        "json": true,
+        "timestamp": "yyyy-mm-dd_HH-MM-ss"
+      },
+      "version": "6.3.2"
+    }
+  }
+}

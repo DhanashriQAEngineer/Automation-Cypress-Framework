@@ -1,0 +1,26 @@
+{
+  "LOB": "HO",
+  "env":"TEST",
+
+  "DEV": {
+    "URL": "",
+    "AgentUsername": "",
+    "AgentPassword": "",
+    "UWUsername": "",
+    "UWPassword": ""
+  },
+  "TEST": {
+    "URL": "",
+    "AgentUsername": "",
+    "AgentPassword": "",
+    "UWUsername": "",
+    "UWPassword": ""
+  },
+  "UAT": {
+    "URL": "",
+    "AgentUsername": "",
+    "AgentPassword": "",
+    "UWUsername": "",
+    "UWPassword": ""
+  }
+}

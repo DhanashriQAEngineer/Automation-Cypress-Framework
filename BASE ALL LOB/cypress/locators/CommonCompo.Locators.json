@@ -1,0 +1,130 @@
+{
+  "login": {
+    "loginForm": {
+      "label": "Login Form",
+      "locator": "form[data-testid='loginform']",
+      "dataPath": "loginForm",
+      "type": "form",
+      "required": false
+    },
+    "username": {
+      "label": "Username",
+      "locator": "input[name='username']",
+      "errorMessage": "Please login using your email ID as the username.",
+      "dataPath": "username",
+      "type": "text",
+      "required": true
+    },
+    "password": {
+      "label": "Password",
+      "locator": "input[name='password']",
+      "dataPath": "password",
+      "type": "password",
+      "required": true
+    },
+    "signInButton": {
+      "label": "Sign In",
+      "locator": "input.buttonLogin[type='submit']",
+      "dataPath": "signIn",
+      "type": "button",
+      "required": false
+    },
+    "forgotPassword": {
+      "label": "Forgot Password",
+      "locator": ".register-user span:first-child",
+      "dataPath": "forgotPassword",
+      "type": "link",
+      "required": false
+    },
+    "register": {
+      "label": "Register",
+      "locator": ".register-user span:last-child",
+      "dataPath": "register",
+      "type": "link",
+      "required": false
+    },
+    "userNameInfoText": {
+      "label": "Username Info Text",
+      "locator": ".userNameInfoText",
+      "dataPath": "userNameInfo",
+      "type": "label",
+      "required": false
+    },
+    "browserText": {
+      "label": "Browser Compatibility Text",
+      "locator": ".browserText",
+      "dataPath": "browserText",
+      "type": "label",
+      "required": false
+    }
+  },
+  "lobSelection": {
+    "commercialAuto": {
+      "label": "Commercial Auto",
+      "locator": "img[src*='commercial-auto']",
+      "dataPath": "commercialAuto",
+      "type": "button",
+      "required": false
+    },
+    "homeowners": {
+      "label": "Homeowners",
+      "locator": "img[src*='homeowners'], [data-testid*='homeowners'], button:contains('Homeowners'), a:contains('Homeowners')",
+      "dataPath": "homeowners",
+      "type": "button",
+      "required": false
+    },
+    "flood": {
+      "label": "Flood",
+      "locator": "img[src*='l-flood']",
+      "dataPath": "flood",
+      "type": "button",
+      "required": false
+    },
+    "personalAuto": {
+      "label": "Personal Auto",
+      "locator": "img[src*='l-personalauto']",
+      "dataPath": "personalAuto",
+      "type": "button",
+      "required": false
+    }
+  },
+  "navigation": {
+    "skipButton": {
+      "label": "Skip Button",
+      "locator": "#__next > div.wrapper.bg-image > div > div.right-panel.d-flex.justify-content-center.align-items-center > div > div > div.bg-white.p-4 > div.d-flex.justify-content-end.gap-2 > button.btn.btn-outline-secondary",
+      "dataPath": "skipButton",
+      "type": "button",
+      "required": false
+    },
+    "nextButton": {
+      "label": "Next Button",
+      "locator": "button.btn-primary",
+      "dataPath": "nextButton",
+      "type": "button",
+      "required": false
+    }
+  },
+  "LHSIcon": {
+    "accountHub": {
+      "label": "Account Hub",
+      "locator": "a[name='AccountHub']",
+      "dataPath": "accountHub",
+      "type": "link",
+      "required": false
+    },
+    "startSubmission": {
+      "label": "Start Submission",
+      "locator": "a[name='GenerateQuote']",
+      "dataPath": "startSubmission",
+      "type": "link",
+      "required": false
+    },
+    "myCommunicationHub": {
+      "label": "My Communication Hub",
+      "locator": "a[name='MyCommunicationHub']",
+      "dataPath": "myCommunicationHub",
+      "type": "link",
+      "required": false
+    }
+  }
+}

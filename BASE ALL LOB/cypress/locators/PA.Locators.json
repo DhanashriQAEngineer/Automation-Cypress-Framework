@@ -1,0 +1,37 @@
+{
+  "personalAuto": {
+    "quotePage": {
+      "vehicleDetails": {
+        "vin": "#pa-vehicle-vin",
+        "year": "#pa-vehicle-year",
+        "make": "#pa-vehicle-make",
+        "model": "#pa-vehicle-model",
+        "trim": "#pa-vehicle-trim"
+      },
+      "driverDetails": {
+        "firstName": "#pa-driver-first-name",
+        "lastName": "#pa-driver-last-name",
+        "dateOfBirth": "#pa-driver-dob",
+        "licenseNumber": "#pa-driver-license",
+        "licenseState": "#pa-driver-license-state"
+      },
+      "coverage": {
+        "bodilyInjury": "#pa-bodily-injury",
+        "propertyDamage": "#pa-property-damage",
+        "comprehensive": "#pa-comprehensive",
+        "collision": "#pa-collision"
+      },
+      "buttons": {
+        "continue": "#pa-continue-btn",
+        "getQuote": "#pa-get-quote-btn",
+        "save": "#pa-save-btn"
+      }
+    },
+    "policyPage": {
+      "policyNumber": "#pa-policy-number",
+      "effectiveDate": "#pa-effective-date",
+      "expirationDate": "#pa-expiration-date"
+    }
+  }
+}
+

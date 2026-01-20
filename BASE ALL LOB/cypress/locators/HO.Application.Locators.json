@@ -1,0 +1,4782 @@
+{
+  "policyholder": {
+    "personalDetails": {
+      "firstName": {
+        "label": "First Name*",
+        "locator": "#ho-firstName",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": "Please enter valid First Name",
+        "dataPath": "InsuredAccount.FirstName",
+        "type": "textPA",
+        "required": true
+      },
+      "middleName": {
+        "label": "Middle Name",
+        "locator": "#ho-middleName",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": "Please enter valid Middle Name",
+        "dataPath": "InsuredAccount.MiddleName",
+        "type": "textPA",
+        "required": false
+      },
+      "lastName": {
+        "label": "Last Name*",
+        "locator": "#ho-lastName",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": "Please enter valid Last Name",
+        "dataPath": "InsuredAccount.LastName",
+        "type": "textPA",
+        "required": true
+      },
+      "applicantDOB": {
+        "label": "Date of Birth*",
+        "locator": "#ho-applicantDOB",
+        "minLength": null,
+        "maxLength": null,
+        "values": null,
+        "errorMessage": "Please select Date of birth",
+        "dataPath": "InsuredAccount.OtherDetails.DateOfBirth",
+        "type": "date",
+        "required": true,
+        "format": "MM/dd/yyyy"
+      },
+      "occupation": {
+        "label": "Occupation*",
+        "locator": "#ho-occupation",
+        "minLength": null,
+        "maxLength": "100",
+        "values": null,
+        "errorMessage": "Please enter Occupation",
+        "dataPath": "InsuredAccount.OtherDetails.Occupation",
+        "type": "text",
+        "required": true
+      },
+      "applicantEmployerName": {
+        "label": "Applicant's Employer Name*",
+        "locator": "#ho-applicantEmployerName",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": "Please enter Employer Name",
+        "dataPath": "InsuredAccount.OtherDetails.ApplicantEmployerName",
+        "type": "text",
+        "required": true
+      },
+      "llcType": {
+        "label": "Type of Business*",
+        "locator": "#ho-llcType",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "llc",
+            "label": "LLC",
+            "value": "LLC"
+          },
+          {
+            "key": "trust",
+            "label": "Trust",
+            "value": "Trust"
+          },
+          {
+            "key": "corporation",
+            "label": "Corporation",
+            "value": "Corporation"
+          }
+        ],
+        "errorMessage": "Please select type of business",
+        "dataPath": "InsuredAccount.BusinessInfo.BusinessType",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "llcName": {
+        "label": "Name*",
+        "locator": "#ho-llcName",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": "Please enter valid Name",
+        "dataPath": "InsuredAccount.BusinessInfo.BusinessName",
+        "type": "text",
+        "required": true
+      },
+      "isPropertyLLC": {
+        "label": "is the Property Under an LLC, Trust or Corporation?",
+        "locator": "#ho-isPropertyLLC",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "isppropertyllc",
+            "label": "is the Property Under an LLC, Trust or Corporation?",
+            "value": true
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.IsLLC",
+        "type": "checkbox",
+        "required": false
+      }
+    },
+    "insuredContactDetails": {
+      "insuredNumber": {
+        "label": "Phone Number*",
+        "locator": "#ho-insuredNumber",
+        "minLength": null,
+        "maxLength": null,
+        "values": null,
+        "errorMessage": "Please enter valid Cell Number",
+        "dataPath": "InsuredAccount.Communications.0.Value",
+        "type": "phone",
+        "required": true
+      },
+      "insuredEmailAddress": {
+        "label": "Insured Email Address*",
+        "locator": "#ho-insuredEmailAddress",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": "Please enter valid Email",
+        "dataPath": "InsuredAccount.Communications.1.Value",
+        "type": "email",
+        "required": true
+      },
+      "isMailingSame": {
+        "label": "Is the mailing address same as the property address?",
+        "locator": "#ho-isMailingSame",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "true",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "false",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.HasSameMailingAddress",
+        "type": "toggle",
+        "required": false
+      },
+      "insuredAccountAddress": {
+        "label": "Address*",
+        "locator": "#ho-insuredAccountAddress",
+        "minLength": null,
+        "maxLength": null,
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "InsuredAccount.BusinessInfo.Locations.0.Address",
+        "type": "locationwithedit",
+        "required": true,
+        "includedFields": [
+          "AddressLine1",
+          "AddressLine2",
+          "City",
+          "State",
+          "Zip"
+        ]
+      }
+    },
+    "secondaryPolicyHolderDetails": {
+      "hasJointPolicyHolder": {
+        "label": "Any secondary policy holder",
+        "locator": "#ho-hasJointPolicyHolder",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "true",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "false",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "InsuredAccount.HasJointPolicyHolder",
+        "type": "toggle",
+        "required": false
+      },
+      "secondaryApplicantFirstName": {
+        "label": "First Name*",
+        "locator": "#ho-secondaryApplicantFirstName",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": "Please enter valid First Name",
+        "dataPath": "JointPolicyHolders.0.FirstName",
+        "type": "textPA",
+        "required": true
+      },
+      "secondaryApplicantMiddleName": {
+        "label": "Middle Name",
+        "locator": "#ho-secondaryApplicantMiddleName",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": "Please enter valid Middle Name",
+        "dataPath": "JointPolicyHolders.0.MiddleName",
+        "type": "textPA",
+        "required": false
+      },
+      "secondaryApplicantLastName": {
+        "label": "Last Name*",
+        "locator": "#ho-secondaryApplicantLastName",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": "Please enter valid Last Name",
+        "dataPath": "JointPolicyHolders.0.LastName",
+        "type": "textPA",
+        "required": true
+      },
+      "secondaryApplicantDOB": {
+        "label": "Date of Birth*",
+        "locator": "#ho-secondaryApplicantDOB",
+        "minLength": null,
+        "maxLength": null,
+        "values": null,
+        "errorMessage": "Please select Date of birth",
+        "dataPath": "JointPolicyHolders.0.OtherDetails.DateOfBirth",
+        "type": "date",
+        "required": true,
+        "format": "MM/dd/yyyy"
+      },
+      "secondaryApplicantOccupation": {
+        "label": "Occupation",
+        "locator": "#ho-secondaryApplicantOccupation",
+        "minLength": null,
+        "maxLength": "100",
+        "values": null,
+        "errorMessage": "Please enter Occupation",
+        "dataPath": "JointPolicyHolders.0.OtherDetails.Occupation",
+        "type": "text",
+        "required": false
+      },
+      "secondaryApplicantEmployerName": {
+        "label": "Employer Name",
+        "locator": "#ho-secondaryApplicantEmployerName",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": "Please enter Employer Name",
+        "dataPath": "JointPolicyHolders.0.OtherDetails.EmployerName",
+        "type": "text",
+        "required": false
+      }
+    },
+    "policyDetails": {
+      "lobType": {
+        "label": "LOB Type*",
+        "locator": "#ho-lobType",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "HO3",
+            "label": "HO-3",
+            "value": "HO3"
+          }
+        ],
+        "errorMessage": "Please select lob type",
+        "dataPath": "Attributes.Lob",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "occupancyType": {
+        "label": "Occupancy Type*",
+        "locator": "#ho-occupancyType",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "primary",
+            "label": "Primary",
+            "value": "Primary"
+          },
+          {
+            "Key": "secondary",
+            "label": "Secondary",
+            "value": "Secondary"
+          },
+          {
+            "Key": "rental",
+            "label": "Rental",
+            "value": "Rental"
+          },
+          {
+            "Key": "secondaryRental",
+            "label": "Secondary Rental",
+            "value": "Secondary Rental"
+          }
+        ],
+        "errorMessage": "Please select occupancy",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.OccupancyType",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "policyTerm": {
+        "label": "Policy Term*",
+        "locator": "#ho-policyTerm",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "12",
+            "label": "12 Month",
+            "value": 12
+          }
+        ],
+        "errorMessage": "Please select policy term",
+        "dataPath": "PolicyTerm.Value",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "desiredCoverageStartDate": {
+        "label": "Desired Coverage Start Date*",
+        "locator": "#ho-desiredCoverageStartDate",
+        "minLength": null,
+        "maxLength": null,
+        "values": null,
+        "errorMessage": "Please select Date of birth",
+        "dataPath": "EffectiveDate",
+        "type": "date",
+        "required": true,
+        "format": "MM/dd/yyyy"
+      }
+    },
+    "renewalAccountDetails": {
+      "isRenewalAccount": {
+        "label": "Renewal Account",
+        "locator": "#ho-isRenewalAccount",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "true",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "false",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "IsRenewalAccount",
+        "type": "toggle",
+        "required": false
+      },
+      "expiringPolicyNo": {
+        "label": "Expiring Policy No.*",
+        "locator": "#ho-expiringPolicyNo",
+        "minLength": "5",
+        "maxLength": "30",
+        "values": null,
+        "errorMessage": "Please enter the Expiring Policy Number",
+        "dataPath": "ExpiringPolicyNo",
+        "type": "text",
+        "required": true
+      },
+      "renewalTerm": {
+        "label": "Renewal Term*",
+        "locator": "#ho-renewalTerm",
+        "minLength": "1",
+        "maxLength": "3",
+        "values": null,
+        "errorMessage": "Please enter the Renewal Term",
+        "dataPath": "RenewalTerm",
+        "type": "number2",
+        "required": true
+      }
+    },
+    "validations": {
+      "phoneNumber": {
+        "dataPath": "InsuredAccount.Communications.1.Value",
+        "expression": "($length(InsuredAccount.Communications[Type = 'PhNo'].Value) = 10 )",
+        "message": "Phone Number is not valid"
+      }
+    },
+    "navigation": {
+      "dashboard": "/Dashboard/Accounthub",
+      "nextPage": "/Personal/HomeOwners/Application/Property",
+      "renewalsdashboard": "/Dashboard/Renewals"
+    }
+  },
+  "property": {
+    "basicDetails": {
+      "addressLine1": {
+        "label": "Street Address 1*",
+        "locator": "#ho-addressLine1",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": "Please enter Street Address",
+        "dataPath": "Risks.Properties.0.Address.AddressLine1",
+        "type": "text",
+        "required": true
+      },
+      "addressLine2": {
+        "label": "Street Address 2",
+        "locator": "#ho-addressLine2",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": "Please enter Street Address",
+        "dataPath": "Risks.Properties.0.Address.AddressLine2",
+        "type": "text",
+        "required": false
+      },
+      "County": {
+        "label": "County*",
+        "locator": "#ho-County",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": "Please enter County",
+        "dataPath": "Risks.Properties.0.Address.County",
+        "type": "text",
+        "required": true
+      },
+      "manualCity": {
+        "label": "City*",
+        "locator": "#ho-manualCity",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": "Please enter City",
+        "dataPath": "Risks.Properties.0.Address.City",
+        "type": "text",
+        "required": true
+      },
+      "manualState": {
+        "label": "State*",
+        "locator": "#ho-manualState",
+        "minLength": null,
+        "maxLength": "2",
+        "values": null,
+        "errorMessage": "Please enter State",
+        "dataPath": "Risks.Properties.0.Address.State",
+        "type": "textPA",
+        "required": true
+      },
+      "zip": {
+        "label": "Zip*",
+        "locator": "#ho-zip",
+        "minLength": null,
+        "maxLength": "5",
+        "values": null,
+        "errorMessage": "Please enter Zip",
+        "dataPath": "Risks.Properties.0.Address.Zip",
+        "type": "number2",
+        "required": true
+      },
+      "yearBuilt": {
+        "label": "Year Built*",
+        "locator": "#ho-yearBuilt",
+        "minLength": null,
+        "maxLength": "4",
+        "values": null,
+        "errorMessage": "Please enter year ",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.YearBuilt",
+        "type": "number2",
+        "required": true
+      },
+      "areaSQFT": {
+        "label": "Area (Sq. Ft)*",
+        "locator": "#ho-areaSQFT",
+        "minLength": null,
+        "maxLength": "8",
+        "values": null,
+        "errorMessage": "Please enter area (Sq. Ft)",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.SquareFeet",
+        "type": "currency",
+        "required": true
+      },
+      "constructionType": {
+        "label": "Construction Type*",
+        "locator": "#ho-constructionType",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "frame",
+            "label": "Frame",
+            "value": "Frame"
+          },
+          {
+            "Key": "modularHome",
+            "label": "Modular Home",
+            "value": "Modular Home"
+          },
+          {
+            "Key": "masonry",
+            "label": "Masonry",
+            "value": "Masonry"
+          },
+          {
+            "Key": "masonryVeneer",
+            "label": "Masonry Veneer",
+            "value": "Masonry Veneer"
+          },
+          {
+            "Key": "logHome",
+            "label": "Log Home",
+            "value": "Log Home"
+          },
+          {
+            "Key": "joistedMasonry",
+            "label": "Joisted Masonry",
+            "value": "Joisted Masonry"
+          },
+          {
+            "Key": "handHewn",
+            "label": "Hand-Hewn",
+            "value": "Hand-Hewn"
+          },
+          {
+            "Key": "fireResistive",
+            "label": "Fire Resistive",
+            "value": "Fire Resistive"
+          },
+          {
+            "Key": "milled",
+            "label": "Milled",
+            "value": "Milled"
+          },
+          {
+            "Key": "mfgMobileHome",
+            "label": "MFG/Mobile Home",
+            "value": "MFG/Mobile Home"
+          },
+          {
+            "Key": "other",
+            "label": "Other",
+            "value": "Other"
+          }
+        ],
+        "errorMessage": "Please select construction type",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.ConstructionType",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "protectionClass": {
+        "label": "Protection Class*",
+        "locator": "#ho-protectionClass",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "2",
+            "label": "2",
+            "value": "2"
+          },
+          {
+            "Key": "3",
+            "label": "3",
+            "value": "3"
+          },
+          {
+            "Key": "4",
+            "label": "4",
+            "value": "4"
+          },
+          {
+            "Key": "5",
+            "label": "5",
+            "value": "5"
+          },
+          {
+            "Key": "6",
+            "label": "6",
+            "value": "6"
+          },
+          {
+            "Key": "7",
+            "label": "7",
+            "value": "7"
+          },
+          {
+            "Key": "8",
+            "label": "8",
+            "value": "8"
+          },
+          {
+            "Key": "8A",
+            "label": "8A",
+            "value": "8A"
+          },
+          {
+            "Key": "9",
+            "label": "9",
+            "value": "9"
+          },
+          {
+            "Key": "10",
+            "label": "10",
+            "value": "10"
+          }
+        ],
+        "errorMessage": "Please select protection class",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.ProtectionClass",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "hydrantDistance": {
+        "label": "Distance to the Hydrant (in Feet)*",
+        "locator": "#ho-hydrantDistance",
+        "minLength": null,
+        "maxLength": "4",
+        "values": null,
+        "errorMessage": "Please enter Hydrant distance in feet",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.HydrantDistance",
+        "type": "currency",
+        "required": true
+      },
+      "fireStationDistance": {
+        "label": "Fire Station Distance (Miles)*",
+        "locator": "#ho-fireStationDistance",
+        "minLength": null,
+        "maxLength": "4",
+        "values": null,
+        "errorMessage": "Please enter fire station distance in miles",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.FireStationDistance",
+        "type": "currency",
+        "required": true
+      },
+      "fireStationDriveDuration": {
+        "label": "Fire Station Drive Duration (Minutes)*",
+        "locator": "#ho-fireStationDriveDuration",
+        "minLength": null,
+        "maxLength": "4",
+        "values": null,
+        "errorMessage": "Please enter fire station drive duration in minutes",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.FireStationDriveDuration",
+        "type": "currency",
+        "required": true
+      },
+      "noOfStories": {
+        "label": "Number of Stories*",
+        "locator": "#ho-noOfStories",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "1",
+            "label": "1",
+            "value": "1"
+          },
+          {
+            "Key": "2",
+            "label": "2",
+            "value": "2"
+          },
+          {
+            "Key": "3",
+            "label": "3",
+            "value": "3"
+          },
+          {
+            "Key": "4",
+            "label": "4",
+            "value": "4"
+          }
+        ],
+        "errorMessage": "Please select number of stories",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.NoOfStories",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "noOfFamilies": {
+        "label": "Number of Families*",
+        "locator": "#ho-noOfFamilies",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "1",
+            "label": "1",
+            "value": "1"
+          },
+          {
+            "Key": "2",
+            "label": "2",
+            "value": "2"
+          },
+          {
+            "Key": "3",
+            "label": "3",
+            "value": "3"
+          },
+          {
+            "Key": "4",
+            "label": "4",
+            "value": "4"
+          }
+        ],
+        "errorMessage": "Please select Number of Families",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.NoOfFamilies",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "foundation": {
+        "label": "Foundation*",
+        "locator": "#ho-foundation",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "Open",
+            "label": "Open",
+            "value": "Open"
+          },
+          {
+            "Key": "Closed",
+            "label": "Closed",
+            "value": "Closed"
+          },
+          {
+            "Key": "Stilts",
+            "label": "Stilts",
+            "value": "Stilts"
+          }
+        ],
+        "errorMessage": "Please select Foundation",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.Foundation",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "fireScore": {
+        "label": "Fire Score*",
+        "locator": "#ho-fireScore",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "low",
+            "label": "Low",
+            "value": "low"
+          },
+          {
+            "Key": "moderate",
+            "label": "Moderate",
+            "value": "moderate"
+          },
+          {
+            "Key": "high",
+            "label": "High",
+            "value": "high"
+          },
+          {
+            "Key": "veryHigh",
+            "label": "Very High",
+            "value": "very high"
+          }
+        ],
+        "errorMessage": "Please select Fire Score",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.FireScore",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "brushFire": {
+        "label": "Brush Fire Distance (in feet)*",
+        "locator": "#ho-brushFire",
+        "minLength": null,
+        "maxLength": "8",
+        "values": null,
+        "errorMessage": "Please enter fire distance in feet",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.BrushFireDistance",
+        "type": "currency",
+        "required": true
+      },
+      "fireAlarm": {
+        "label": "Central Station Fire Alarm*",
+        "locator": "#ho-fireAlarm",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "none",
+            "label": "None",
+            "value": "None"
+          },
+          {
+            "Key": "localAlarm",
+            "label": "Local Alarm",
+            "value": "Local Alarm"
+          },
+          {
+            "Key": "centralStationAlarm",
+            "label": "Central Station Alarm",
+            "value": "Central Station Alarm"
+          }
+        ],
+        "errorMessage": "Please select fire alarm",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.FireAlarm",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "burglarAlarm": {
+        "label": "Central Station Burglar Alarm*",
+        "locator": "#ho-burglarAlarm",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "none",
+            "label": "None",
+            "value": "None"
+          },
+          {
+            "Key": "localAlarm",
+            "label": "Local Alarm",
+            "value": "Local Alarm"
+          },
+          {
+            "Key": "centralStationAlarm",
+            "label": "Central Station Alarm",
+            "value": "Central Station Alarm"
+          }
+        ],
+        "errorMessage": "Please select Burglar alarm",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.BurglarAlarms",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "sprinklerSystem": {
+        "label": "Sprinkler System*",
+        "locator": "#ho-sprinklerSystem",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "yes",
+            "label": "Yes",
+            "value": "Yes"
+          },
+          {
+            "Key": "no",
+            "label": "No",
+            "value": "No"
+          }
+        ],
+        "errorMessage": "Please select Sprinkler System",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.SprinklerSystem",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "distanceToTidalWater": {
+        "label": "Distance to tidal water (Miles)*",
+        "locator": "#ho-distanceToTidalWater",
+        "minLength": null,
+        "maxLength": "4",
+        "values": null,
+        "errorMessage": "Please enter distance to tidal water in miles",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.DistanceToTidalWater",
+        "type": "currency",
+        "required": true
+      },
+      "visibleToNeighbours": {
+        "label": "Visible to Neighbours",
+        "locator": "#ho-visibleToNeighbours",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "true",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "false",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.VisibleToNeighbours",
+        "type": "toggle",
+        "required": true
+      },
+      "deadbolt": {
+        "label": "Deadbolt",
+        "locator": "#ho-deadbolt",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "true",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "false",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.Deadbolt",
+        "type": "toggle",
+        "required": true
+      },
+      "fireExtinguisher": {
+        "label": "Fire Extinguisher",
+        "locator": "#ho-fireExtinguisher",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "true",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "false",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.FireExtinguisher",
+        "type": "toggle",
+        "required": true
+      },
+      "shortTermRental": {
+        "label": "Short Term Rental",
+        "locator": "#ho-shortTermRental",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "true",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "false",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.ShortTermRental",
+        "type": "toggle",
+        "required": true
+      },
+      "weeksRentedPerYear": {
+        "label": "Max number of weeks rented per year*",
+        "locator": "#ho-weeksRentedPerYear",
+        "minLength": null,
+        "maxLength": "2",
+        "values": null,
+        "errorMessage": "Please enter Weeks Rented Per Year",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.WeeksRentedPerYear",
+        "type": "number2",
+        "required": true
+      }
+    },
+    "houseDetails": {
+      "roofType": {
+        "label": "Roof Type*",
+        "locator": "#ho-roofType",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "Tile",
+            "label": "Tile",
+            "value": "Tile"
+          },
+          {
+            "key": "Metal",
+            "label": "Metal",
+            "value": "Metal"
+          },
+          {
+            "key": "Slate",
+            "label": "Slate",
+            "value": "Slate"
+          },
+          {
+            "key": "Shake/Wood Shingles",
+            "label": "Shake/Wood Shingles",
+            "value": "Shake/Wood Shingles"
+          },
+          {
+            "key": "Green",
+            "label": "Green",
+            "value": "Green"
+          },
+          {
+            "key": "T-Lock Shingles",
+            "label": "T-Lock Shingles",
+            "value": "T-Lock Shingles"
+          },
+          {
+            "key": "Multi Layered",
+            "label": "Multi Layered",
+            "value": "Multi Layered"
+          },
+          {
+            "key": "Composition Shingles",
+            "label": "Composition Shingles",
+            "value": "Composition Shingles"
+          },
+          {
+            "key": "Asphalt Shingles",
+            "label": "Asphalt Shingles",
+            "value": "Asphalt Shingles"
+          },
+          {
+            "key": "Built up/Roll",
+            "label": "Built up/Roll",
+            "value": "Built up/Roll"
+          }
+        ],
+        "errorMessage": "Please select Roof type",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.RoofType",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "roofUpdateYear": {
+        "label": "Roof Update Year*",
+        "locator": "#ho-roofUpdateYear",
+        "minLength": null,
+        "maxLength": "4",
+        "values": null,
+        "errorMessage": "Please enter Roof Update Year",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.RoofUpdateYear",
+        "type": "number2",
+        "required": false
+      },
+      "roofUpdateType": {
+        "label": "Roof Update Type*",
+        "locator": "#ho-roofUpdateType",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "Full",
+            "label": "Full",
+            "value": "Full"
+          },
+          {
+            "key": "Partial",
+            "label": "Partial",
+            "value": "Partial"
+          },
+          {
+            "key": "None",
+            "label": "None",
+            "value": "None"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.RoofUpdateType",
+        "type": "toggle",
+        "required": true
+      },
+      "heatingType": {
+        "label": "Heating Type*",
+        "locator": "#ho-heatingType",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "None",
+            "label": "None",
+            "value": "None"
+          },
+          {
+            "key": "Electric",
+            "label": "Electric",
+            "value": "Electric"
+          },
+          {
+            "key": "Gas",
+            "label": "Gas",
+            "value": "Gas"
+          },
+          {
+            "key": "Oil",
+            "label": "Oil",
+            "value": "Oil"
+          },
+          {
+            "key": "Space Heater",
+            "label": "Space Heater",
+            "value": "Space Heater"
+          },
+          {
+            "key": "Woodstoves",
+            "label": "Woodstoves",
+            "value": "Woodstoves"
+          },
+          {
+            "key": "Pellet Stoves",
+            "label": "Pellet Stoves",
+            "value": "Pellet Stoves"
+          },
+          {
+            "key": "Kerosene Heaters",
+            "label": "Kerosene Heaters",
+            "value": "Kerosene Heaters"
+          },
+          {
+            "key": "Coal Burning Stoves",
+            "label": "Coal Burning Stoves",
+            "value": "Coal Burning Stoves"
+          },
+          {
+            "key": "Portable Space Heaters",
+            "label": "Portable Space Heaters",
+            "value": "Portable Space Heaters"
+          }
+        ],
+        "errorMessage": "Please select Heating type",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.HeatingType",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "heatingUpdateYear": {
+        "label": "Heating Update Year*",
+        "locator": "#ho-heatingUpdateYear",
+        "minLength": null,
+        "maxLength": "4",
+        "values": null,
+        "errorMessage": "Please enter Heating Update Year",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.HeatingUpdateYear",
+        "type": "number2",
+        "required": false
+      },
+      "heatingUpdateType": {
+        "label": "Heating Update Type*",
+        "locator": "#ho-heatingUpdateType",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "Full",
+            "label": "Full",
+            "value": "Full"
+          },
+          {
+            "key": "Partial",
+            "label": "Partial",
+            "value": "Partial"
+          },
+          {
+            "key": "None",
+            "label": "None",
+            "value": "None"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.HeatingUpdateType",
+        "type": "toggle",
+        "required": true
+      },
+      "electricalType": {
+        "label": "Electrical Type*",
+        "locator": "#ho-electricalType",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "Circuit Breakers",
+            "label": "Circuit Breakers",
+            "value": "Circuit Breakers"
+          },
+          {
+            "key": "Knob & Tube",
+            "label": "Knob & Tube",
+            "value": "Knob and Tube"
+          },
+          {
+            "key": "Aluminum",
+            "label": "Aluminum",
+            "value": "Aluminum"
+          },
+          {
+            "key": "Fuses Less than 100 amps",
+            "label": "Fuses Less than 100 amps",
+            "value": "Fuses Less than 100 amps"
+          },
+          {
+            "key": "Fuses 100 amps and greater",
+            "label": "Fuses 100 amps and greater",
+            "value": "Fuses 100 amps and greater"
+          },
+          {
+            "key": "Cloth Wiring",
+            "label": "Cloth Wiring",
+            "value": "Cloth Wiring"
+          },
+          {
+            "key": "Double Tapped",
+            "label": "Double Tapped",
+            "value": "Double Tapped"
+          }
+        ],
+        "errorMessage": "Please select Roof type",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.ElectricalType",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "electricalUpdateYear": {
+        "label": "Electrical Update Year*",
+        "locator": "#ho-electricalUpdateYear",
+        "minLength": null,
+        "maxLength": "4",
+        "values": null,
+        "errorMessage": "Please enter Electrical Update Year",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.ElectricalUpdateYear",
+        "type": "number2",
+        "required": false
+      },
+      "electricalUpdateType": {
+        "label": "Electrical Update Type*",
+        "locator": "#ho-electricalUpdateType",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "Full",
+            "label": "Full",
+            "value": "Full"
+          },
+          {
+            "key": "Partial",
+            "label": "Partial",
+            "value": "Partial"
+          },
+          {
+            "key": "None",
+            "label": "None",
+            "value": "None"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.ElectricalUpdateType",
+        "type": "toggle",
+        "required": true
+      },
+      "plumbingType": {
+        "label": "Plumbing Type*",
+        "locator": "#ho-plumbingType",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "Galvanized",
+            "label": "Galvanized",
+            "value": "Galvanized"
+          },
+          {
+            "key": "Polybutylene",
+            "label": "Polybutylene",
+            "value": "Polybutylene"
+          },
+          {
+            "key": "Cast Iron",
+            "label": "Cast Iron",
+            "value": "Cast Iron"
+          },
+          {
+            "key": "Copper",
+            "label": "Copper",
+            "value": "Copper"
+          },
+          {
+            "key": "PEX",
+            "label": "PEX",
+            "value": "PEX"
+          },
+          {
+            "key": "PVC/CPVC",
+            "label": "PVC/CPVC",
+            "value": "PVC/CPVC"
+          }
+        ],
+        "errorMessage": "Please select Plumbing Type",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.PlumbingType",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "plumbingUpdateYear": {
+        "label": "Plumbing Update Year*",
+        "locator": "#ho-plumbingUpdateYear",
+        "minLength": null,
+        "maxLength": "4",
+        "values": null,
+        "errorMessage": "Please enter Roof Update Year",
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.PlumbingUpdateYear",
+        "type": "number2",
+        "required": false
+      },
+      "plumbingUpdateType": {
+        "label": "Plumbing Update Type*",
+        "locator": "#ho-plumbingUpdateType",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "Full",
+            "label": "Full",
+            "value": "Full"
+          },
+          {
+            "key": "Partial",
+            "label": "Partial",
+            "value": "Partial"
+          },
+          {
+            "key": "None",
+            "label": "None",
+            "value": "None"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.PlumbingUpdateType",
+        "type": "toggle",
+        "required": true
+      }
+    },
+    "validations": {
+      "YearBuilt": {
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.YearBuilt",
+        "expression": "(Risks.Properties.PropertyRiskAttributes.YearBuilt != null) and ($length(Risks.Properties.PropertyRiskAttributes.YearBuilt) = 4) and Risks.Properties.PropertyRiskAttributes.YearBuilt < $now()",
+        "message": "Year built cannot be greater than current year"
+      },
+      "SquareFeet": {
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.SquareFeet",
+        "expression": "(Risks.Properties.PropertyRiskAttributes.SquareFeet) > '0'",
+        "message": "Area should be greater than 0"
+      },
+      "RoofUpdateYear": {
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.RoofUpdateYear",
+        "expression": "Risks.Properties.PropertyRiskAttributes.RoofUpdateYear != null and Risks.Properties.PropertyRiskAttributes.RoofUpdateYear != '' and Risks.Properties.PropertyRiskAttributes.RoofUpdateYear <= $now() and Risks.Properties.PropertyRiskAttributes.RoofUpdateYear >= Risks.Properties.PropertyRiskAttributes.YearBuilt",
+        "message": "Roof Update Year cannot be less than year built or greater than current year"
+      },
+      "HeatingUpdateYear": {
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.HeatingUpdateYear",
+        "expression": "Risks.Properties.PropertyRiskAttributes.HeatingUpdateYear != null and Risks.Properties.PropertyRiskAttributes.HeatingUpdateYear != '' and Risks.Properties.PropertyRiskAttributes.HeatingUpdateYear <= $now() and Risks.Properties.PropertyRiskAttributes.HeatingUpdateYear >= Risks.Properties.PropertyRiskAttributes.YearBuilt",
+        "message": "Heating Update Year cannot be less than year built or greater than current year"
+      },
+      "ElectricalUpdateYear": {
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.ElectricalUpdateYear",
+        "expression": "Risks.Properties.PropertyRiskAttributes.ElectricalUpdateYear != null and Risks.Properties.PropertyRiskAttributes.ElectricalUpdateYear != '' and Risks.Properties.PropertyRiskAttributes.ElectricalUpdateYear <= $now() and Risks.Properties.PropertyRiskAttributes.ElectricalUpdateYear >= Risks.Properties.PropertyRiskAttributes.YearBuilt",
+        "message": "Electrical Update Year cannot be less than year built or greater than current year"
+      },
+      "PlumbingUpdateYear": {
+        "dataPath": "Risks.Properties.0.PropertyRiskAttributes.PlumbingUpdateYear",
+        "expression": "Risks.Properties.PropertyRiskAttributes.PlumbingUpdateYear != null and Risks.Properties.PropertyRiskAttributes.PlumbingUpdateYear != '' and Risks.Properties.PropertyRiskAttributes.PlumbingUpdateYear <= $now() and Risks.Properties.PropertyRiskAttributes.PlumbingUpdateYear >= Risks.Properties.PropertyRiskAttributes.YearBuilt",
+        "message": "Plumbing Update Year cannot be less than year built or greater than current year"
+      }
+    },
+    "navigation": {
+      "dashboard": "/Dashboard/Accounthub",
+      "prevPage": "/Application/PolicyHolder",
+      "nextPage": "/Application/RiskQualifiers",
+      "renewalsdashboard": "/Dashboard/Renewals"
+    }
+  },
+  "riskqualifiers": {
+    "UWQuestionsCard": {
+      "isAnyBusinessOnPremise": {
+        "label": "Any business conducted on premises? (Including farms, day care,  etc.)*",
+        "locator": "#ho-isAnyBusinessOnPremise",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "isanybusinessonpremiseyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "isanybusinessonpremiseno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsAnyBusinessOnPremise",
+        "type": "toggle",
+        "required": false
+      },
+      "anyResidenceEmployees": {
+        "label": "Any residence employees?*",
+        "locator": "#ho-anyResidenceEmployees",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "anyresidenceemployeesyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "anyresidenceemployeesno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.AnyResidenceEmployees",
+        "type": "toggle",
+        "required": false
+      },
+      "noOfFullTimeEmployees": {
+        "label": "I. Number of full time employees*",
+        "locator": "#ho-noOfFullTimeEmployees",
+        "minLength": null,
+        "maxLength": "8",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "Underwriting.NoOfFullTimeEmployees",
+        "type": "currency",
+        "required": true
+      },
+      "noOfPartTimeEmployees": {
+        "label": "II. Number of part time employees*",
+        "locator": "#ho-noOfPartTimeEmployees",
+        "minLength": null,
+        "maxLength": "8",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "Underwriting.NoOfPartTimeEmployees",
+        "type": "currency",
+        "required": true
+      },
+      "isPropertyInHazardArea": {
+        "label": "Any brush, flooding, forest fire hazard, landslide, etc?*",
+        "locator": "#ho-isPropertyInHazardArea",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "ispropertyinhazardareayes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "ispropertyinhazardareano",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsPropertyInHazardArea",
+        "type": "toggle",
+        "required": false
+      },
+      "anyOtherResidence": {
+        "label": "Any other residences owned, occupied or rented?*",
+        "locator": "#ho-anyOtherResidence",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "anyotherresidenceyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "anyotherresidenceno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.AnyOtherResidence",
+        "type": "toggle",
+        "required": false
+      },
+      "isAnyOtherInsuranceWithCompany": {
+        "label": "Any other insurance with this company?*",
+        "locator": "#ho-isAnyOtherInsuranceWithCompany",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "isanyotherinsurancewithcompanyyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "isanyotherinsurancewithcompanyno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsAnyOtherInsuranceWithCompany",
+        "type": "toggle",
+        "required": false
+      },
+      "listPolicyNumber": {
+        "label": "List policy numbers :*",
+        "locator": "#ho-listPolicyNumber",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "Underwriting.ListPolicyNumber",
+        "type": "text",
+        "required": true
+      },
+      "anyCoverageHistoryInLastThreeYear": {
+        "label": "Any coverage declined, cancelled or non-renewed during the last three years?*",
+        "locator": "#ho-anyCoverageHistoryInLastThreeYear",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "anycoveragehistoryinlastthreeyearyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "anycoveragehistoryinlastthreeyearno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.AnyCoverageHistoryInLastThreeYear",
+        "type": "toggle",
+        "required": false
+      },
+      "hadForeclosureRepossessionOrBankruptcy": {
+        "label": "Has applicant had any foreclosure, repossession, bankruptcy, judgment or lien procedures filed during the past three years?*",
+        "locator": "#ho-hadForeclosureRepossessionOrBankruptcy",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "hadforeclosurerepossessionorbankruptcyyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "hadforeclosurerepossessionorbankruptcyno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.HadForeclosureRepossessionOrBankruptcy",
+        "type": "toggle",
+        "required": false
+      },
+      "reasonForForeclosureRepossessionOrBankruptcy": {
+        "label": "I. Reason*",
+        "locator": "#ho-reasonForForeclosureRepossessionOrBankruptcy",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "Underwriting.ReasonForForeclosureRepossessionOrBankruptcy",
+        "type": "text",
+        "required": true
+      },
+      "statusForForeclosureRepossessionOrBankruptcy": {
+        "label": "II. Status*",
+        "locator": "#ho-statusForForeclosureRepossessionOrBankruptcy",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "bankruptcy1",
+            "label": "Open",
+            "value": "1"
+          },
+          {
+            "key": "bankruptcy2",
+            "label": "Closed",
+            "value": "0"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.StatusForForeclosureRepossessionOrBankruptcy",
+        "type": "toggle",
+        "required": true
+      },
+      "dateClosedForForeclosureRepossessionOrBankruptcy": {
+        "label": "Date Closed*",
+        "locator": "#ho-dateClosedForForeclosureRepossessionOrBankruptcy",
+        "minLength": null,
+        "maxLength": null,
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "Underwriting.DateClosedStatusForForeclosureRepossessionOrBankruptcy",
+        "type": "date",
+        "required": true,
+        "format": "MM/dd/yyyy"
+      },
+      "isApplicantDelinquentOnMortgageOrTaxPayment": {
+        "label": "Is applicant delinquent on mortgage or tax payments?*",
+        "locator": "#ho-isApplicantDelinquentOnMortgageOrTaxPayment",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "isapplicantdelinquentonmortgageortaxpaymentyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "isapplicantdelinquentonmortgageortaxpaymentno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsApplicantDelinquentOnMortgageOrTaxPayment",
+        "type": "toggle",
+        "required": false
+      },
+      "isExoticAnimalOrPet": {
+        "label": "Animals or exotic pets kept on premises?*",
+        "locator": "#ho-isExoticAnimalOrPet",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "isexoticanimalorpetyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "isexoticanimalorpetno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsExoticAnimalOrPet",
+        "type": "toggle",
+        "required": false
+      },
+      "animalOrPetBreed": {
+        "label": "I. Breed*",
+        "locator": "#ho-animalOrPetBreed",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "Underwriting.AnimalOrPetBreed",
+        "type": "text",
+        "required": true
+      },
+      "isAnimalWithBiteHistory": {
+        "label": "II. Any animal with a prior bite or attack history?*",
+        "locator": "#ho-isAnimalWithBiteHistory",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "isanimalwithbitehistoryyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "isanimalwithbitehistoryno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsAnimalWithBiteHistory",
+        "type": "toggle",
+        "required": false
+      },
+      "addTypeOfAnimalBox": {
+        "label": "Add Type of Animals*",
+        "locator": "#ho-addTypeOfAnimalBox",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "Underwriting.AddTypeOfAnimalBox",
+        "type": "text",
+        "required": true
+      },
+      "isLakeOrPondOrDockOnPremises": {
+        "label": "Any lake, pond or dock on premises?*",
+        "locator": "#ho-isLakeOrPondOrDockOnPremises",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "islakeorpondordockonpremisesyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "islakeorpondordockonpremisesno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsLakeOrPondOrDockOnPremises",
+        "type": "toggle",
+        "required": false
+      },
+      "isPropertyMoreThanFiveAcres": {
+        "label": "Is property situated on more than five acres?*",
+        "locator": "#ho-isPropertyMoreThanFiveAcres",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "ispropertymorethanfiveacresyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "ispropertymorethanfiveacresno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsPropertyMoreThanFiveAcres",
+        "type": "toggle",
+        "required": false
+      },
+      "noOfAcres": {
+        "label": "I. No. of acres:*",
+        "locator": "#ho-noOfAcres",
+        "minLength": null,
+        "maxLength": "8",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "Underwriting.NoOfAcres",
+        "type": "currency",
+        "required": true
+      },
+      "describeLandUse": {
+        "label": "II. Describe land use:*",
+        "locator": "#ho-describeLandUse",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "Underwriting.DescribeLandUse",
+        "type": "text",
+        "required": true
+      },
+      "otherStructureOnPremise": {
+        "label": "Other structures on premises? (barns, sheds, etc.)*",
+        "locator": "#ho-otherStructureOnPremise",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "otherstructureonpremiseyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "otherstructureonpremiseno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.OtherStructureOnPremise",
+        "type": "toggle",
+        "required": false
+      },
+      "describeStructureOnPremise": {
+        "label": "Describe*",
+        "locator": "#ho-describeStructureOnPremise",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "Underwriting.DescribeStructureOnPremise",
+        "type": "text",
+        "required": true
+      },
+      "isBuildingRetrofittedForEarthQuake": {
+        "label": "Is building retrofitted for earthquake?*",
+        "locator": "#ho-isBuildingRetrofittedForEarthQuake",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "isbuildingretrofittedforearthquakeyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "isbuildingretrofittedforearthquakeno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsBuildingRetrofittedForEarthQuake",
+        "type": "toggle",
+        "required": false
+      },
+      "isAnyCriminalHistory": {
+        "label": "During the last five (5) years (ten (10) years in RI) has any  applicant or household member been indicted or convicted of any  crime? (In RI, failure to disclose the existence of an arson  conviction is a misdemeanor punishable by a sentence of up to one year of imprisonment.)*",
+        "locator": "#ho-isAnyCriminalHistory",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "isanycriminalhistoryyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "isanycriminalhistoryno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsAnyCriminalHistory",
+        "type": "toggle",
+        "required": false
+      },
+      "isAnyExistingDamages": {
+        "label": "Is there any existing fire, water or structural damage?*",
+        "locator": "#ho-isAnyExistingDamages",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "isanyexistingdamagesyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "isanyexistingdamagesno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsAnyExistingDamages",
+        "type": "toggle",
+        "required": false
+      },
+      "isUnderRenovationOrReconstruction": {
+        "label": "Is building undergoing renovation or reconstruction?*",
+        "locator": "#ho-isUnderRenovationOrReconstruction",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "isunderrenovationorreconstructionyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "isunderrenovationorreconstructionno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsUnderRenovationOrReconstruction",
+        "type": "toggle",
+        "required": false
+      },
+      "contractorName": {
+        "label": "Contractor Name:*",
+        "locator": "#ho-contractorName",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "Underwriting.ContractorName",
+        "type": "text",
+        "required": true
+      },
+      "completionDate": {
+        "label": "Completion Date:*",
+        "locator": "#ho-completionDate",
+        "minLength": null,
+        "maxLength": null,
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "Underwriting.CompletionDate",
+        "type": "date",
+        "required": true,
+        "format": "MM/dd/yyyy"
+      },
+      "completedValue": {
+        "label": "Completed Value:*",
+        "locator": "#ho-completedValue",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "Underwriting.CompletedValue",
+        "type": "text",
+        "required": true
+      },
+      "isHouseForSale": {
+        "label": "Is house for sale?*",
+        "locator": "#ho-isHouseForSale",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "ishouseforsaleyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "ishouseforsaleno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsHouseForSale",
+        "type": "toggle",
+        "required": false
+      },
+      "isAnyCommercialOrNonResidentialProperty": {
+        "label": "Is property within 300 ft. of a commercial or non residential property*",
+        "locator": "#ho-isAnyCommercialOrNonResidentialProperty",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "isanycommercialornonresidentialpropertyyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "isanycommercialornonresidentialpropertyno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsAnyCommercialOrNonResidentialProperty",
+        "type": "toggle",
+        "required": false
+      },
+      "isTrampolineOnPremise": {
+        "label": "Is there a trampoline on the premises?*",
+        "locator": "#ho-isTrampolineOnPremise",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "istrampolineonpremiseyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "istrampolineonpremiseno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsTrampolineOnPremise",
+        "type": "toggle",
+        "required": false
+      },
+      "isStructureConverted": {
+        "label": "Was the structure originally built for other than a private residence and then converted?*",
+        "locator": "#ho-isStructureConverted",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "isstructureconvertedyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "isstructureconvertedno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsStructureConverted",
+        "type": "toggle",
+        "required": false
+      },
+      "isAnySwimingPool": {
+        "label": "Any swimming pool on premises?*",
+        "locator": "#ho-isAnySwimingPool",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "isanyswimingpoolyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "isanyswimingpoolno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsAnySwimingPool",
+        "type": "toggle",
+        "required": false
+      },
+      "isSwimingPoolEnclosed": {
+        "label": "Is the pool has approved Fencing?*",
+        "locator": "#ho-isSwimingPoolEnclosed",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "isswimingpoolenclosedyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "isswimingpoolenclosedno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsSwimingPoolEnclosed",
+        "type": "toggle",
+        "required": false
+      },
+      "isAnyDivingBoardsPresent": {
+        "label": "If diving boards are present ?*",
+        "locator": "#ho-isAnyDivingBoardsPresent",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "isanydivingboardspresentyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "isanydivingboardspresentno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsAnyDivingBoardsPresent",
+        "type": "toggle",
+        "required": false
+      },
+      "isAnySlidesPresent": {
+        "label": "If Slides are present ?*",
+        "locator": "#ho-isAnySlidesPresent",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "isanyslidespresentyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "isanyslidespresentno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsAnySlidesPresent",
+        "type": "toggle",
+        "required": false
+      },
+      "isThePropertyCurrentlyInsured": {
+        "label": "Is the property currently insured?*",
+        "locator": "#ho-isThePropertyCurrentlyInsured",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "IsThePropertyCurrentlyInsuredyes",
+            "label": "Yes",
+            "value": "true"
+          },
+          {
+            "key": "IsThePropertyCurrentlyInsuredno",
+            "label": "No",
+            "value": "false"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.IsThePropertyCurrentlyInsured",
+        "type": "toggle",
+        "required": false
+      },
+      "priorInsuranceCompany": {
+        "label": "Prior Insurance Company*",
+        "locator": "#ho-priorInsuranceCompany",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "Underwriting.PriorInsuranceCompany",
+        "type": "text",
+        "required": true
+      },
+      "PriorInsurancePolicyNumber": {
+        "label": "Policy Number*",
+        "locator": "#ho-PriorInsurancePolicyNumber",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "Underwriting.PriorInsurancePolicyNumber",
+        "type": "text",
+        "required": true
+      },
+      "PriorInsuranceExpirationDate": {
+        "label": "Prior Insurance Expiration Date*",
+        "locator": "#ho-PriorInsuranceExpirationDate",
+        "minLength": null,
+        "maxLength": null,
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "Underwriting.PriorInsuranceExpirationDate",
+        "type": "date",
+        "required": true,
+        "format": "MM/dd/yyyy"
+      }
+    },
+    "InsuranceHistoryCard": {
+      "LapsesInCoverages": {
+        "label": "Lapses in Coverages (Years)*",
+        "locator": "#ho-LapsesInCoverages",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "lapse0",
+            "label": "No lapse",
+            "value": "0"
+          },
+          {
+            "key": "lapse1",
+            "label": "1",
+            "value": "1"
+          },
+          {
+            "key": "lapse2",
+            "label": "2",
+            "value": "2"
+          },
+          {
+            "key": "lapse3",
+            "label": "Over 2",
+            "value": "3"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "PriorInsurances.LapsesInCoverages",
+        "type": "toggle",
+        "required": false
+      },
+      "ReasonForLapseInCoverage": {
+        "label": "Reason for Lapse in Coverage*",
+        "locator": "#ho-ReasonForLapseInCoverage",
+        "minLength": null,
+        "maxLength": 400,
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "PriorInsurances.ReasonLapsesInCoverages",
+        "type": "textarea",
+        "required": true
+      },
+      "hidderfield": {
+        "label": "",
+        "locator": "#ho-hidderfield",
+        "minLength": null,
+        "maxLength": null,
+        "values": null,
+        "errorMessage": null,
+        "dataPath": null,
+        "type": "label",
+        "required": false
+      },
+      "NoOfClaims": {
+        "label": "No. of home Insurance claims in last 3 years*",
+        "locator": "#ho-NoOfClaims",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "id": "1",
+            "key": "0",
+            "label": "0",
+            "value": "0"
+          },
+          {
+            "id": "2",
+            "key": "1",
+            "label": "1",
+            "value": "1"
+          },
+          {
+            "id": "3",
+            "key": "2",
+            "label": "2",
+            "value": "2"
+          },
+          {
+            "id": "4",
+            "key": "3",
+            "label": "3",
+            "value": "3"
+          },
+          {
+            "id": "5",
+            "key": "4",
+            "label": "4",
+            "value": "4"
+          },
+          {
+            "id": "6",
+            "key": "5",
+            "label": "5 or more",
+            "value": "5"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Attributes.NoOfClaims",
+        "type": "buttonlist",
+        "required": true
+      }
+    },
+    "ClaimDetails": {
+      "claimsLabel": {
+        "label": "Claim @labelIndex",
+        "locator": "#ho-claimsLabel",
+        "minLength": null,
+        "maxLength": null,
+        "values": null,
+        "errorMessage": null,
+        "dataPath": null,
+        "type": "label",
+        "required": false
+      },
+      "claimsDateofLoss": {
+        "label": "Date of loss*",
+        "locator": "#ho-claimsDateofLoss",
+        "minLength": null,
+        "maxLength": null,
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.DateofLoss",
+        "type": "date",
+        "required": true,
+        "format": "MM/dd/yyyy"
+      },
+      "claimsAmountPaid": {
+        "label": "Amount Paid*",
+        "locator": "#ho-claimsAmountPaid",
+        "minLength": null,
+        "maxLength": 8,
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.PaidAmount",
+        "type": "currency",
+        "required": true
+      },
+      "claimsTypeOfIncident": {
+        "label": "Type of incident*",
+        "locator": "#ho-claimsTypeOfIncident",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "typeOfIncident1",
+            "label": "Fire",
+            "value": "Fire"
+          },
+          {
+            "key": "typeOfIncident2",
+            "label": "Lightning",
+            "value": "Lightning"
+          },
+          {
+            "key": "typeOfIncident3",
+            "label": "Water Damage & Freezing",
+            "value": "Water Damage & Freezing"
+          },
+          {
+            "key": "typeOfIncident4",
+            "label": "Wind/Hail",
+            "value": "Wind/Hail"
+          },
+          {
+            "key": "typeOfIncident5",
+            "label": "Mold",
+            "value": "Mold"
+          },
+          {
+            "key": "typeOfIncident6",
+            "label": "Theft/Burglary",
+            "value": "Theft/Burglary"
+          },
+          {
+            "key": "typeOfIncident7",
+            "label": "Smoke",
+            "value": "Smoke"
+          },
+          {
+            "key": "typeOfIncident8",
+            "label": "Animal Liability",
+            "value": "Animal Liability"
+          },
+          {
+            "key": "typeOfIncident9",
+            "label": "Slip and Fall",
+            "value": "Slip and Fall"
+          },
+          {
+            "key": "typeOfIncident10",
+            "label": "Property Damage to others",
+            "value": "Property Damage to others"
+          },
+          {
+            "key": "typeOfIncident11",
+            "label": "All other liability claim",
+            "value": "All other liability claim"
+          },
+          {
+            "key": "typeOfIncident12",
+            "label": "V&MM",
+            "value": "V&MM"
+          }
+        ],
+        "errorMessage": "Please select Type of incident",
+        "dataPath": "@iteratorIndex.IncidentType",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "claimstatus": {
+        "label": "Claim Status*",
+        "locator": "#ho-claimstatus",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "claimstatus1",
+            "label": "Open",
+            "value": "1"
+          },
+          {
+            "key": "claimstatus2",
+            "label": "Closed",
+            "value": "0"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Status",
+        "type": "toggle",
+        "required": false
+      },
+      "claimdesc": {
+        "label": "Claim Description*",
+        "locator": "#ho-claimdesc",
+        "minLength": null,
+        "maxLength": "400",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Remark",
+        "type": "textarea",
+        "required": true
+      }
+    },
+    "MortgageeSection": {
+      "mdLabel": {
+        "label": "Mortgagee Details @labelIndex",
+        "locator": "#ho-mdLabel",
+        "minLength": null,
+        "maxLength": null,
+        "values": null,
+        "errorMessage": null,
+        "dataPath": null,
+        "type": "label",
+        "required": false
+      },
+      "mdDynamicContent": {
+        "label": "",
+        "locator": "#ho-mdDynamicContent",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "M_NAME_DYNAMIC_CONTENT",
+            "label": "@iteratorIndex.Name",
+            "value": "Please add name"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": null,
+        "type": "dynamicContent",
+        "required": false
+      },
+      "mdinsuredName": {
+        "label": "Name*",
+        "locator": "#ho-mdinsuredName",
+        "minLength": null,
+        "maxLength": "50",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Name",
+        "type": "text",
+        "required": true
+      },
+      "mdstreetName": {
+        "label": "Street Name*",
+        "locator": "#ho-mdstreetName",
+        "minLength": null,
+        "maxLength": "150",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Address.AddressLine1",
+        "type": "text",
+        "required": true
+      },
+      "mdCity": {
+        "label": "City*",
+        "locator": "#ho-mdCity",
+        "minLength": null,
+        "maxLength": "50",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Address.City",
+        "type": "text",
+        "required": true
+      },
+      "mdzipcode": {
+        "label": "Zipcode*",
+        "locator": "#ho-mdzipcode",
+        "minLength": null,
+        "maxLength": "5",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Address.Zip",
+        "type": "number2",
+        "required": true
+      },
+      "mdState": {
+        "label": "State*",
+        "locator": "#ho-mdState",
+        "minLength": null,
+        "maxLength": "2",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Address.State",
+        "type": "textPA",
+        "required": true
+      },
+      "mdLoanNo": {
+        "label": "Loan No.*",
+        "locator": "#ho-mdLoanNo",
+        "minLength": null,
+        "maxLength": "50",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.ReferenceNumber",
+        "type": "text",
+        "required": true
+      }
+    },
+    "AdditionalInsuredSection": {
+      "aiLabel": {
+        "label": "Additional Insured @labelIndex",
+        "locator": "#ho-aiLabel",
+        "minLength": null,
+        "maxLength": null,
+        "values": null,
+        "errorMessage": null,
+        "dataPath": null,
+        "type": "label",
+        "required": false
+      },
+      "aiinsuredName": {
+        "label": "Name*",
+        "locator": "#ho-aiinsuredName",
+        "minLength": null,
+        "maxLength": "50",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Name",
+        "type": "text",
+        "required": true
+      },
+      "aistreetName": {
+        "label": "Street Name*",
+        "locator": "#ho-aistreetName",
+        "minLength": null,
+        "maxLength": "150",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Address.AddressLine1",
+        "type": "text",
+        "required": true
+      },
+      "aiCity": {
+        "label": "City*",
+        "locator": "#ho-aiCity",
+        "minLength": null,
+        "maxLength": "50",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Address.City",
+        "type": "text",
+        "required": true
+      },
+      "aizipcode": {
+        "label": "Zipcode*",
+        "locator": "#ho-aizipcode",
+        "minLength": null,
+        "maxLength": "5",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Address.Zip",
+        "type": "number2",
+        "required": true
+      },
+      "aiState": {
+        "label": "State*",
+        "locator": "#ho-aiState",
+        "minLength": null,
+        "maxLength": "2",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Address.State",
+        "type": "textPA",
+        "required": true
+      },
+      "aiRemark": {
+        "label": "Explain the Insurable Interest in this Location*",
+        "locator": "#ho-aiRemark",
+        "minLength": null,
+        "maxLength": 350,
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Remark",
+        "type": "text",
+        "required": true
+      }
+    },
+    "AdditionalInterestSection": {
+      "ainLabel": {
+        "label": "Additional Interest @labelIndex",
+        "locator": "#ho-ainLabel",
+        "minLength": null,
+        "maxLength": null,
+        "values": null,
+        "errorMessage": null,
+        "dataPath": null,
+        "type": "label",
+        "required": false
+      },
+      "aininsuredName": {
+        "label": "Name*",
+        "locator": "#ho-aininsuredName",
+        "minLength": null,
+        "maxLength": "50",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Name",
+        "type": "text",
+        "required": true
+      },
+      "ainstreetName": {
+        "label": "Street Name*",
+        "locator": "#ho-ainstreetName",
+        "minLength": null,
+        "maxLength": "150",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Address.AddressLine1",
+        "type": "text",
+        "required": true
+      },
+      "ainCity": {
+        "label": "City*",
+        "locator": "#ho-ainCity",
+        "minLength": null,
+        "maxLength": "50",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Address.City",
+        "type": "text",
+        "required": true
+      },
+      "ainzipcode": {
+        "label": "Zipcode*",
+        "locator": "#ho-ainzipcode",
+        "minLength": null,
+        "maxLength": "5",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Address.Zip",
+        "type": "number2",
+        "required": true
+      },
+      "ainState": {
+        "label": "State*",
+        "locator": "#ho-ainState",
+        "minLength": null,
+        "maxLength": "2",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Address.State",
+        "type": "textPA",
+        "required": true
+      },
+      "ainRemark": {
+        "label": "Explain the Insurable Interest in this Location*",
+        "locator": "#ho-ainRemark",
+        "minLength": null,
+        "maxLength": 350,
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Remark",
+        "type": "text",
+        "required": true
+      }
+    },
+    "TrustSection": {
+      "trstLabel": {
+        "label": "Trust @labelIndex",
+        "locator": "#ho-trstLabel",
+        "minLength": null,
+        "maxLength": null,
+        "values": null,
+        "errorMessage": null,
+        "dataPath": null,
+        "type": "label",
+        "required": false
+      },
+      "trstinsuredName": {
+        "label": "Name*",
+        "locator": "#ho-trstinsuredName",
+        "minLength": null,
+        "maxLength": "50",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Name",
+        "type": "text",
+        "required": true
+      },
+      "trststreetName": {
+        "label": "Street Name*",
+        "locator": "#ho-trststreetName",
+        "minLength": null,
+        "maxLength": "150",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Address.AddressLine1",
+        "type": "text",
+        "required": true
+      },
+      "trstCity": {
+        "label": "City*",
+        "locator": "#ho-trstCity",
+        "minLength": null,
+        "maxLength": "50",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Address.City",
+        "type": "text",
+        "required": true
+      },
+      "trstzipcode": {
+        "label": "Zipcode*",
+        "locator": "#ho-trstzipcode",
+        "minLength": null,
+        "maxLength": "5",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Address.Zip",
+        "type": "number2",
+        "required": true
+      },
+      "trstState": {
+        "label": "State*",
+        "locator": "#ho-trstState",
+        "minLength": null,
+        "maxLength": "2",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Address.State",
+        "type": "textPA",
+        "required": true
+      },
+      "trstRemark": {
+        "label": "Description*",
+        "locator": "#ho-trstRemark",
+        "minLength": null,
+        "maxLength": "250",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "@iteratorIndex.Remark",
+        "type": "text",
+        "required": true
+      }
+    },
+    "PaymentCard": {
+      "paymethod": {
+        "label": "Pay Method*",
+        "locator": "#ho-paymethod",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "mortgageebill",
+            "label": "Mortgagee Bill",
+            "value": "Mortgagee Bill"
+          },
+          {
+            "key": "ach",
+            "label": "ACH",
+            "value": "ACH"
+          },
+          {
+            "key": "creditcard",
+            "label": "Credit  Card",
+            "value": "Credit  Card"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "PaymentTerms.PayOption",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "payplan": {
+        "label": "Pay Plan*",
+        "locator": "#ho-payplan",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "escrow",
+            "label": "Escrow",
+            "value": "Escrow"
+          },
+          {
+            "key": "payinfull",
+            "label": "Pay in full",
+            "value": "Pay in full"
+          },
+          {
+            "key": "monthly",
+            "label": "Monthly",
+            "value": "Monthly"
+          },
+          {
+            "key": "quarterly",
+            "label": "Quarterly",
+            "value": "Quarterly"
+          },
+          {
+            "key": "semiannual",
+            "label": "Semi-Annual",
+            "value": "Semi-Annual"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "PaymentTerms.PayPlan",
+        "type": "search-dropdown",
+        "required": true
+      }
+    },
+    "navigation": {
+      "dashboard": "/Dashboard/Accounthub",
+      "prevPage": "/Personal/HomeOwners/Application/Property",
+      "nextPage": "/Application/Coverage",
+      "renewalsdashboard": "/Dashboard/Renewals"
+    }
+  },
+  "coverage": {
+    "sectionIproperty": {
+      "coverageA": {
+        "label": "Dwelling (Coverage A)*",
+        "locator": "#ho-coverageA",
+        "minLength": null,
+        "maxLength": "9",
+        "values": null,
+        "errorMessage": "Please select dwelling",
+        "dataPath": "Risks.Properties.0.Coverages.0.Value",
+        "type": "currency",
+        "required": true
+      },
+      "coverageB": {
+        "label": "Other Structures (Coverage B)*",
+        "locator": "#ho-coverageB",
+        "minLength": null,
+        "maxLength": "9",
+        "values": null,
+        "errorMessage": "Please select Other Structures",
+        "dataPath": "Risks.Properties.0.Coverages.1.Value",
+        "type": "currency",
+        "required": true
+      },
+      "coverageC": {
+        "label": "Personal Property (Coverage C)*",
+        "locator": "#ho-coverageC",
+        "minLength": null,
+        "maxLength": "9",
+        "values": null,
+        "errorMessage": "Please select Personal Property",
+        "dataPath": "Risks.Properties.0.Coverages.2.Value",
+        "type": "currency",
+        "required": true
+      },
+      "coverageD": {
+        "label": "Loss of Use (Coverage D)*",
+        "locator": "#ho-coverageD",
+        "minLength": null,
+        "maxLength": "9",
+        "values": null,
+        "errorMessage": "Please select Loss of Use",
+        "dataPath": "Risks.Properties.0.Coverages.3.Value",
+        "type": "currency",
+        "required": true
+      }
+    },
+    "sectionIIliability": {
+      "coverageE": {
+        "label": "Liability (Coverages E)*",
+        "locator": "#ho-coverageE",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "0",
+            "label": "Excluded",
+            "value": "0"
+          },
+          {
+            "Key": "100000",
+            "label": "100,000",
+            "value": "100000"
+          },
+          {
+            "Key": "300000",
+            "label": "300,000",
+            "value": "300000"
+          },
+          {
+            "Key": "500000",
+            "label": "500,000",
+            "value": "500000"
+          },
+          {
+            "Key": "1000000",
+            "label": "1,000,000",
+            "value": "1000000"
+          }
+        ],
+        "errorMessage": "Please select Liability",
+        "dataPath": "Risks.Properties.0.Coverages.4.Value",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "coverageF": {
+        "label": "Medical Payments (Coverages F)*",
+        "locator": "#ho-coverageF",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "0",
+            "label": "Excluded",
+            "value": "0"
+          },
+          {
+            "Key": "1000",
+            "label": "1,000",
+            "value": "1000"
+          },
+          {
+            "Key": "2000",
+            "label": "2,000",
+            "value": "2000"
+          },
+          {
+            "Key": "3000",
+            "label": "3,000",
+            "value": "3000"
+          },
+          {
+            "Key": "4000",
+            "label": "4,000",
+            "value": "4000"
+          },
+          {
+            "Key": "5000",
+            "label": "5,000",
+            "value": "5000"
+          }
+        ],
+        "errorMessage": "Please select Medical Payments",
+        "dataPath": "Risks.Properties.0.Coverages.5.Value",
+        "type": "search-dropdown",
+        "required": true
+      }
+    },
+    "optionalCoverages": {
+      "lossAssessment": {
+        "label": "Loss Assessment*",
+        "locator": "#ho-lossAssessment",
+        "minLength": null,
+        "maxLength": "9",
+        "values": null,
+        "errorMessage": "Please select Loss Assessment",
+        "dataPath": "Risks.Properties.0.Coverages.6.Value",
+        "type": "currency",
+        "required": true
+      },
+      "ordinanceOrLaw": {
+        "label": "Ordinance OR Law*",
+        "locator": "#ho-ordinanceOrLaw",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "10",
+            "label": "10%",
+            "value": "10"
+          },
+          {
+            "Key": "15",
+            "label": "15%",
+            "value": "15"
+          },
+          {
+            "Key": "30",
+            "label": "30%",
+            "value": "30"
+          }
+        ],
+        "errorMessage": "Please select Ordinance OR Law",
+        "dataPath": "Risks.Properties.0.Coverages.7.Value",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "increasedCovC": {
+        "label": "Increased Cov C Option*",
+        "locator": "#ho-increasedCovC",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "None",
+            "label": "None",
+            "value": "None"
+          },
+          {
+            "Key": "Increased Special Limits",
+            "label": "Increased Special Limits",
+            "value": "Increased Special Limits"
+          },
+          {
+            "Key": "Increased Jewellery/Watches/Furs",
+            "label": "Increased Jewellery/Watches/Furs",
+            "value": "Increased Jewellery/Watches/Furs"
+          }
+        ],
+        "errorMessage": "Please select Cov C Option",
+        "dataPath": "Risks.Properties.0.Coverages.8.Value",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "personalInjuryCover": {
+        "label": "Personal Injury Cover*",
+        "locator": "#ho-personalInjuryCover",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "yes",
+            "label": "Included",
+            "value": "yes"
+          },
+          {
+            "Key": "no",
+            "label": "Excluded",
+            "value": "no"
+          }
+        ],
+        "errorMessage": "Please select Personal Injury Cover",
+        "dataPath": "Risks.Properties.0.Coverages.9.Value",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "specialComputerCoverage": {
+        "label": "Special Computer Coverage*",
+        "locator": "#ho-specialComputerCoverage",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "yes",
+            "label": "Included",
+            "value": "yes"
+          },
+          {
+            "Key": "no",
+            "label": "Excluded",
+            "value": "no"
+          }
+        ],
+        "errorMessage": "Please select Special Computer Coverage",
+        "dataPath": "Risks.Properties.0.Coverages.10.Value",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "replacementCostContents": {
+        "label": "Replacement Cost Contents*",
+        "locator": "#ho-replacementCostContents",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "yes",
+            "label": "Included",
+            "value": "yes"
+          },
+          {
+            "Key": "no",
+            "label": "Excluded",
+            "value": "no"
+          }
+        ],
+        "errorMessage": "Please select Replacement Cost Contents",
+        "dataPath": "Risks.Properties.0.Coverages.11.Value",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "specialPersonalPropertyCoverage": {
+        "label": "Special Personal Property Coverage*",
+        "locator": "#ho-specialPersonalPropertyCoverage",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "yes",
+            "label": "Included",
+            "value": "yes"
+          },
+          {
+            "Key": "no",
+            "label": "Excluded",
+            "value": "no"
+          }
+        ],
+        "errorMessage": "Please select Special Personal Property Coverage",
+        "dataPath": "Risks.Properties.0.Coverages.12.Value",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "waterBackup": {
+        "label": "Water Back Up*",
+        "locator": "#ho-waterBackup",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "0",
+            "label": "Excluded",
+            "value": "0"
+          },
+          {
+            "Key": "2500",
+            "label": "2,500",
+            "value": "2500"
+          },
+          {
+            "Key": "5000",
+            "label": "5,000",
+            "value": "5000"
+          },
+          {
+            "Key": "10000",
+            "label": "10,000",
+            "value": "10000"
+          },
+          {
+            "Key": "25000",
+            "label": "25,000",
+            "value": "25000"
+          }
+        ],
+        "errorMessage": "Please select Water Back up",
+        "dataPath": "Risks.Properties.0.Coverages.13.Value",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "extendedReplacementCost": {
+        "label": "Extended Replacement Cost*",
+        "locator": "#ho-extendedReplacementCost",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "yes",
+            "label": "Included",
+            "value": "yes"
+          },
+          {
+            "Key": "no",
+            "label": "Excluded",
+            "value": "no"
+          }
+        ],
+        "errorMessage": "Please select Extended Replacement Cost",
+        "dataPath": "Risks.Properties.0.Coverages.14.Value",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "identityFraudExp": {
+        "label": "Identity fraud Exp*",
+        "locator": "#ho-identityFraudExp",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "Excluded",
+            "label": "Excluded",
+            "value": "Excluded"
+          },
+          {
+            "Key": "15000",
+            "label": "15,000",
+            "value": "15000"
+          }
+        ],
+        "errorMessage": "Please select Identity Fraud Exp",
+        "dataPath": "Risks.Properties.0.Coverages.15.Value",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "mechanicalBreakDownCoverage": {
+        "label": "Mechanical Breakdown Coverage*",
+        "locator": "#ho-mechanicalBreakDownCoverage",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "yes",
+            "label": "Included",
+            "value": "yes"
+          },
+          {
+            "Key": "no",
+            "label": "Excluded",
+            "value": "no"
+          }
+        ],
+        "errorMessage": "Please select Mechanical Breakdown Coverage",
+        "dataPath": "Risks.Properties.0.Coverages.18.Value",
+        "type": "search-dropdown",
+        "required": true
+      }
+    },
+    "deductible": {
+      "allOtherPerils": {
+        "label": "All Other Perils*",
+        "locator": "#ho-allOtherPerils",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "1000",
+            "label": "1,000",
+            "value": "1000"
+          },
+          {
+            "Key": "1500",
+            "label": "1,500",
+            "value": "1500"
+          },
+          {
+            "Key": "2500",
+            "label": "2,500",
+            "value": "2500"
+          },
+          {
+            "Key": "5000",
+            "label": "5,000",
+            "value": "5000"
+          }
+        ],
+        "errorMessage": "Please select All Other Perils",
+        "dataPath": "Risks.Properties.0.Coverages.19.Value",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "smokeDeductible": {
+        "label": "Smoke Deductible*",
+        "locator": "#ho-smokeDeductible",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "Excluded",
+            "label": "Excluded",
+            "value": "Excluded"
+          },
+          {
+            "Key": "1500",
+            "label": "1,500",
+            "value": "1500"
+          },
+          {
+            "Key": "2000",
+            "label": "2,000",
+            "value": "2000"
+          },
+          {
+            "Key": "2500",
+            "label": "2,500",
+            "value": "2500"
+          },
+          {
+            "Key": "5000",
+            "label": "5,000",
+            "value": "5000"
+          }
+        ],
+        "errorMessage": "Please select Smoke Deductible",
+        "dataPath": "Risks.Properties.0.Coverages.20.Value",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "theftDeductible": {
+        "label": "Theft Deductible*",
+        "locator": "#ho-theftDeductible",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "Excluded",
+            "label": "Excluded",
+            "value": "Excluded"
+          },
+          {
+            "Key": "1500",
+            "label": "1,500",
+            "value": "1500"
+          },
+          {
+            "Key": "2000",
+            "label": "2,000",
+            "value": "2000"
+          },
+          {
+            "Key": "2500",
+            "label": "2,500",
+            "value": "2500"
+          },
+          {
+            "Key": "5000",
+            "label": "5,000",
+            "value": "5000"
+          }
+        ],
+        "errorMessage": "Please select Theft Deductible",
+        "dataPath": "Risks.Properties.0.Coverages.21.Value",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "waterDeductible": {
+        "label": "Water Deductible*",
+        "locator": "#ho-waterDeductible",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "Excluded",
+            "label": "Excluded",
+            "value": "Excluded"
+          },
+          {
+            "Key": "1500",
+            "label": "1,500",
+            "value": "1500"
+          },
+          {
+            "Key": "2000",
+            "label": "2,000",
+            "value": "2000"
+          },
+          {
+            "Key": "2500",
+            "label": "2,500",
+            "value": "2500"
+          },
+          {
+            "Key": "5000",
+            "label": "5,000",
+            "value": "5000"
+          }
+        ],
+        "errorMessage": "Please select Water Deductible",
+        "dataPath": "Risks.Properties.0.Coverages.22.Value",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "WindDeductible": {
+        "label": "Wind Deductible*",
+        "locator": "#ho-WindDeductible",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "Excluded",
+            "label": "Excluded",
+            "value": "Excluded"
+          },
+          {
+            "Key": "1500",
+            "label": "1,500",
+            "value": "1500"
+          },
+          {
+            "Key": "2000",
+            "label": "2,000",
+            "value": "2000"
+          },
+          {
+            "Key": "2500",
+            "label": "2,500",
+            "value": "2500"
+          },
+          {
+            "Key": "5000",
+            "label": "5,000",
+            "value": "5000"
+          }
+        ],
+        "errorMessage": "Please select Wind Deductible",
+        "dataPath": "Risks.Properties.0.Coverages.23.Value",
+        "type": "search-dropdown",
+        "required": true
+      }
+    },
+    "ScheduledPersonalPropertySection": {
+      "Category": {
+        "label": "Category*",
+        "locator": "#ho-Category",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "Key": "Antiques",
+            "label": "Antiques",
+            "value": "Antiques"
+          },
+          {
+            "Key": "Bicycles",
+            "label": "Bicycles",
+            "value": "Bicycles"
+          },
+          {
+            "Key": "Camera",
+            "label": "Camera",
+            "value": "Camera"
+          },
+          {
+            "Key": "Coins",
+            "label": "Coins",
+            "value": "Coins"
+          },
+          {
+            "Key": "Fine Arts- No Breakage",
+            "label": "Fine Arts- No Breakage",
+            "value": "Fine Arts- No Breakage"
+          },
+          {
+            "Key": "Fine Arts- Breakage",
+            "label": "Fine Arts- Breakage",
+            "value": "Fine Arts- Breakage"
+          },
+          {
+            "Key": "Furs",
+            "label": "Furs",
+            "value": "Furs"
+          },
+          {
+            "Key": "Golfer's Equipment",
+            "label": "Golfer's Equipment",
+            "value": "GolfersEquipment"
+          },
+          {
+            "Key": "Guns- Collectible",
+            "label": "Guns- Collectible",
+            "value": "Guns- Collectible"
+          },
+          {
+            "Key": "Guns- Fired",
+            "label": "Guns- Fired",
+            "value": "Guns- Fired"
+          },
+          {
+            "Key": "Jewelry",
+            "label": "Jewelry",
+            "value": "Jewelry"
+          },
+          {
+            "Key": "Miscellaneous Personal Property",
+            "label": "Miscellaneous Personal Property",
+            "value": "MiscellaneousPersonalProperty"
+          },
+          {
+            "Key": "Musical Instrument",
+            "label": "Musical Instrument",
+            "value": "MusicalInstrument"
+          },
+          {
+            "Key": "Other Sports Equipment",
+            "label": "Other Sports Equipment",
+            "value": "OtherSportsEquipment"
+          },
+          {
+            "Key": "Silverware",
+            "label": "Silverware",
+            "value": "Silverware"
+          },
+          {
+            "Key": "Stamps",
+            "label": "Stamps",
+            "value": "Stamps"
+          }
+        ],
+        "errorMessage": "Please select Category",
+        "dataPath": "@iteratorIndex.Category",
+        "type": "search-dropdown",
+        "required": true
+      },
+      "Description": {
+        "label": "Description*",
+        "locator": "#ho-Description",
+        "minLength": null,
+        "maxLength": null,
+        "values": null,
+        "errorMessage": "Please select Description",
+        "dataPath": "@iteratorIndex.ItemDescription",
+        "type": "text",
+        "required": true
+      },
+      "Amount": {
+        "label": "Amount*",
+        "locator": "#ho-Amount",
+        "minLength": null,
+        "maxLength": null,
+        "values": null,
+        "errorMessage": "Please select Amount",
+        "dataPath": "@iteratorIndex.Amount",
+        "type": "currency",
+        "required": true
+      }
+    },
+    "AIReview": {
+      "IsAIReviewed": {
+        "label": "AI Review",
+        "locator": "#ho-IsAIReviewed",
+        "minLength": null,
+        "maxLength": null,
+        "values": [
+          {
+            "key": "IsAIReviewedSelected",
+            "label": "",
+            "value": "true"
+          }
+        ],
+        "errorMessage": null,
+        "dataPath": "Underwriting.AIReview.IsAIReviewed",
+        "type": "checkbox",
+        "required": true
+      },
+      "AIReviewedBy": {
+        "label": "Reviewed By*",
+        "locator": "#ho-AIReviewedBy",
+        "minLength": "1",
+        "maxLength": "250",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "Underwriting.AIReview.UserName",
+        "type": "text",
+        "required": false
+      },
+      "AIReviewDateTime": {
+        "label": "AI Review Date*",
+        "locator": "#ho-AIReviewDateTime",
+        "minLength": "1",
+        "maxLength": "250",
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "Underwriting.AIReview.AIReviewDateTime",
+        "type": "text",
+        "required": false
+      },
+      "AIDisclaimer": {
+        "label": "We have reviewed all the AI prefilled data and have corrected it wherever necessary.",
+        "locator": "#ho-AIDisclaimer",
+        "minLength": null,
+        "maxLength": null,
+        "values": null,
+        "errorMessage": null,
+        "dataPath": null,
+        "type": "label",
+        "required": false
+      }
+    },
+    "validations": {
+      "Coverages": {
+        "dataPath": "Risks.Properties.0.Coverages",
+        "expression": "((Risks.Properties.Coverages[Name = 'coverageD'].Name = 'coverageD' and Risks.Properties.Coverages[Name = 'coverageA'].Name = 'coverageA') and (Risks.Properties.Coverages[Name = 'coverageA'].Value).$number() >= (Risks.Properties.Coverages[Name = 'coverageD'].Value).$number())",
+        "message": "Coverage D cannot be greater than Coverage A"
+      }
+    },
+    "navigation": {
+      "dashboard": "/Dashboard/Accounthub",
+      "prevPage": "/Application/RiskQualifiers",
+      "nextPage": "/Application/Summary",
+      "renewalsdashboard": "/Dashboard/Renewals"
+    }
+  },
+  "updateddetails": {
+    "updateddetailsCard": {
+      "endorsementNo": {
+        "label": "ENDORSEMENT NO.",
+        "locator": "#ho-endorsementNo",
+        "minLength": null,
+        "maxLength": null,
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "Transaction.Number",
+        "type": "text",
+        "required": true
+      },
+      "endorsementEffectiveDate": {
+        "label": "ENDORSEMENT EFFECTIVE DATE",
+        "locator": "#ho-endorsementEffectiveDate",
+        "minLength": null,
+        "maxLength": null,
+        "values": null,
+        "errorMessage": null,
+        "dataPath": "Transaction.EffectiveDate",
+        "type": "date",
+        "required": true,
+        "format": "MM/dd/yyyy"
+      },
+      "endorsementDescription": {
+        "label": "ENDORSEMENT DESCRIPTION",
+        "locator": "#ho-endorsementDescription",
+        "minLength": null,
+        "maxLength": "200",
+        "values": null,
+        "errorMessage": "Please enter valid Endorsement Description",
+        "dataPath": "Transaction.Reason",
+        "type": "text",
+        "required": true
+      }
+    }
+  },
+  "actionModals": {
+    "addEditMortgagee": {
+      "MortgageeSection": {
+        "mdLabel": {
+          "label": "Mortgagee Details @labelIndex",
+          "locator": "#ho-mdLabel",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": null,
+          "type": "label",
+          "required": false
+        },
+        "mdinsuredName": {
+          "label": "Name*",
+          "locator": "#ho-mdinsuredName",
+          "minLength": null,
+          "maxLength": "50",
+          "values": null,
+          "errorMessage": "Please enter name",
+          "dataPath": "@iteratorIndex.Name",
+          "type": "text",
+          "required": true
+        },
+        "mdstreetName": {
+          "label": "Street Name*",
+          "locator": "#ho-mdstreetName",
+          "minLength": null,
+          "maxLength": "150",
+          "values": null,
+          "errorMessage": "Please enter street name",
+          "dataPath": "@iteratorIndex.Address.AddressLine1",
+          "type": "text",
+          "required": true
+        },
+        "mdCity": {
+          "label": "City*",
+          "locator": "#ho-mdCity",
+          "minLength": null,
+          "maxLength": "50",
+          "values": null,
+          "errorMessage": "Please enter City",
+          "dataPath": "@iteratorIndex.Address.City",
+          "type": "text",
+          "required": true
+        },
+        "mdzipcode": {
+          "label": "Zip Code*",
+          "locator": "#ho-mdzipcode",
+          "minLength": null,
+          "maxLength": "5",
+          "values": null,
+          "errorMessage": "Please enter zip",
+          "dataPath": "@iteratorIndex.Address.Zip",
+          "type": "number2",
+          "required": true
+        },
+        "mdState": {
+          "label": "State*",
+          "locator": "#ho-mdState",
+          "minLength": null,
+          "maxLength": "2",
+          "values": null,
+          "errorMessage": "Please select state",
+          "dataPath": "@iteratorIndex.Address.State",
+          "type": "search-dropdown",
+          "required": true
+        },
+        "mdLoanNo": {
+          "label": "Loan No.*",
+          "locator": "#ho-mdLoanNo",
+          "minLength": null,
+          "maxLength": "50",
+          "values": null,
+          "errorMessage": "Please enter Loan No",
+          "dataPath": "@iteratorIndex.ReferenceNumber",
+          "type": "text",
+          "required": true
+        }
+      },
+      "AdditionalInsuredSection": {
+        "aiLabel": {
+          "label": "Additional Insured @labelIndex",
+          "locator": "#ho-aiLabel",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": null,
+          "type": "label",
+          "required": false
+        },
+        "aiinsuredName": {
+          "label": "Name*",
+          "locator": "#ho-aiinsuredName",
+          "minLength": null,
+          "maxLength": "50",
+          "values": null,
+          "errorMessage": "Please enter name",
+          "dataPath": "@iteratorIndex.Name",
+          "type": "text",
+          "required": true
+        },
+        "aistreetName": {
+          "label": "Street Name*",
+          "locator": "#ho-aistreetName",
+          "minLength": null,
+          "maxLength": "150",
+          "values": null,
+          "errorMessage": "Please enter street name",
+          "dataPath": "@iteratorIndex.Address.AddressLine1",
+          "type": "text",
+          "required": true
+        },
+        "aiCity": {
+          "label": "City*",
+          "locator": "#ho-aiCity",
+          "minLength": null,
+          "maxLength": "50",
+          "values": null,
+          "errorMessage": "Please enter City",
+          "dataPath": "@iteratorIndex.Address.City",
+          "type": "text",
+          "required": true
+        },
+        "aizipcode": {
+          "label": "Zip Code*",
+          "locator": "#ho-aizipcode",
+          "minLength": null,
+          "maxLength": "5",
+          "values": null,
+          "errorMessage": "Please enter zip",
+          "dataPath": "@iteratorIndex.Address.Zip",
+          "type": "number2",
+          "required": true
+        },
+        "aiState": {
+          "label": "State*",
+          "locator": "#ho-aiState",
+          "minLength": null,
+          "maxLength": "2",
+          "values": null,
+          "errorMessage": "Please select state",
+          "dataPath": "@iteratorIndex.Address.State",
+          "type": "search-dropdown",
+          "required": true
+        }
+      },
+      "AdditionalInterestSection": {
+        "ainLabel": {
+          "label": "Additional Interest @labelIndex",
+          "locator": "#ho-ainLabel",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": null,
+          "type": "label",
+          "required": false
+        },
+        "aininsuredName": {
+          "label": "Name*",
+          "locator": "#ho-aininsuredName",
+          "minLength": null,
+          "maxLength": "50",
+          "values": null,
+          "errorMessage": "Please enter name",
+          "dataPath": "@iteratorIndex.Name",
+          "type": "text",
+          "required": true
+        },
+        "ainstreetName": {
+          "label": "Street Name*",
+          "locator": "#ho-ainstreetName",
+          "minLength": null,
+          "maxLength": "150",
+          "values": null,
+          "errorMessage": "Please enter street name",
+          "dataPath": "@iteratorIndex.Address.AddressLine1",
+          "type": "text",
+          "required": true
+        },
+        "ainCity": {
+          "label": "City*",
+          "locator": "#ho-ainCity",
+          "minLength": null,
+          "maxLength": "50",
+          "values": null,
+          "errorMessage": "Please enter City",
+          "dataPath": "@iteratorIndex.Address.City",
+          "type": "text",
+          "required": true
+        },
+        "ainzipcode": {
+          "label": "Zip Code*",
+          "locator": "#ho-ainzipcode",
+          "minLength": null,
+          "maxLength": "5",
+          "values": null,
+          "errorMessage": "Please enter zip",
+          "dataPath": "@iteratorIndex.Address.Zip",
+          "type": "number2",
+          "required": true
+        },
+        "ainState": {
+          "label": "State*",
+          "locator": "#ho-ainState",
+          "minLength": null,
+          "maxLength": "2",
+          "values": null,
+          "errorMessage": "Please select state",
+          "dataPath": "@iteratorIndex.Address.State",
+          "type": "search-dropdown",
+          "required": true
+        },
+        "ainRemark": {
+          "label": "Explain the Insurable Interest in this Location*",
+          "locator": "#ho-ainRemark",
+          "minLength": null,
+          "maxLength": "250",
+          "values": null,
+          "errorMessage": "Please enter",
+          "dataPath": "@iteratorIndex.Remark",
+          "type": "text",
+          "required": true
+        }
+      }
+    },
+    "adjustpricingmodal": {
+      "adjustPremiumCard": {
+        "adjustPremiumType": {
+          "label": "",
+          "locator": "#ho-adjustPremiumType",
+          "minLength": null,
+          "maxLength": null,
+          "values": [
+            {
+              "Key": "$",
+              "label": "$",
+              "value": "$"
+            },
+            {
+              "Key": "%",
+              "label": "%",
+              "value": "%"
+            }
+          ],
+          "errorMessage": "Please Adjust Premium Type",
+          "dataPath": "Attributes.AdjustPremiumType",
+          "type": "search-dropdown",
+          "required": false
+        },
+        "adjustPremium": {
+          "label": "Adjust Premium",
+          "locator": "#ho-adjustPremium",
+          "minLength": null,
+          "maxLength": "9",
+          "values": null,
+          "errorMessage": "Please enter a valid amount",
+          "dataPath": "PolicyCoverages.Coverages.0.Limit",
+          "type": "currency",
+          "required": false
+        },
+        "adjustPremiumReason": {
+          "label": "Reason",
+          "locator": "#ho-adjustPremiumReason",
+          "minLength": null,
+          "maxLength": null,
+          "values": [
+            {
+              "Key": "lossHistory",
+              "label": "Loss History",
+              "value": "Loss History"
+            },
+            {
+              "Key": "overrideMinimumPremium",
+              "label": "Override minimum premium",
+              "value": "Override minimum premium"
+            },
+            {
+              "Key": "otherReason",
+              "label": "Other Reason",
+              "value": "Other Reason"
+            }
+          ],
+          "errorMessage": "Please select Reason",
+          "dataPath": "Attributes.AdjustPremiumReason",
+          "type": "search-dropdown",
+          "required": false
+        },
+        "adjustPricingOtherReason": {
+          "label": "Other Reason*",
+          "locator": "#ho-adjustPricingOtherReason",
+          "minLength": null,
+          "maxLength": "200",
+          "values": null,
+          "errorMessage": "Please enter a valid reason",
+          "dataPath": "Attributes.AdjustPremiumOtherReason",
+          "type": "textarea",
+          "required": true
+        },
+        "policyFee": {
+          "label": "Policy Fee",
+          "locator": "#ho-policyFee",
+          "minLength": null,
+          "maxLength": "9",
+          "values": null,
+          "errorMessage": "Please enter a valid amount",
+          "dataPath": "FeesAndTaxes.@Index.Value",
+          "type": "currency",
+          "required": false
+        },
+        "inspectionFee": {
+          "label": "Inspection Fee",
+          "locator": "#ho-inspectionFee",
+          "minLength": null,
+          "maxLength": "9",
+          "values": null,
+          "errorMessage": "Please enter a valid amount",
+          "dataPath": "FeesAndTaxes.@Index.Value",
+          "type": "currency",
+          "required": false
+        }
+      }
+    },
+    "agentsignmodal": {
+      "agentSign": {
+        "enterAgentSign": {
+          "label": "",
+          "locator": "#ho-enterAgentSign",
+          "minLength": "2",
+          "maxLength": "50",
+          "values": null,
+          "errorMessage": "Please enter valid Agent Signature",
+          "dataPath": "Agent.Name",
+          "type": "text",
+          "required": true
+        }
+      }
+    },
+    "agentuwreassignmodal": {
+      "agency&UnderwriterDetail": {
+        "agentdetails": {
+          "label": "Agent List*",
+          "locator": "#ho-agentdetails-reassign",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": "Please select agent",
+          "dataPath": "Agent.Reference.0.AIM.ReferenceID",
+          "type": "search-dropdown",
+          "required": true
+        },
+        "underwriterdetails": {
+          "label": "Underwriter List*",
+          "locator": "#ho-underwriterdetails-reassign",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": "Please select underwriter",
+          "dataPath": "UnderWriter.Code",
+          "type": "search-dropdown",
+          "required": true
+        }
+      }
+    },
+    "approveandofferquote": {
+      "onholdremark": {
+        "quoteLeftDynamicContent": {
+          "label": "",
+          "locator": "#ho-quoteLeftDynamicContent-approve",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": null,
+          "type": "dynamicContent",
+          "required": false
+        },
+        "onApproveAndHoldOffer": {
+          "label": "",
+          "locator": "#ho-onApproveAndHoldOffer",
+          "minLength": null,
+          "maxLength": "500",
+          "values": null,
+          "errorMessage": "Please enter valid Remark",
+          "dataPath": "Remark",
+          "type": "textarea",
+          "required": false
+        },
+        "onApproveAndHoldOfferSubjectivity": {
+          "label": "Subjectivity",
+          "locator": "#ho-onApproveAndHoldOfferSubjectivity",
+          "minLength": null,
+          "maxLength": "500",
+          "values": null,
+          "errorMessage": "Please enter valid subjectivity",
+          "dataPath": "Subjectivity",
+          "type": "textarea",
+          "required": false
+        }
+      }
+    },
+    "bindandissuemodal": {
+      "bindRequestCard": {
+        "enterAssurantValueEffective": {
+          "label": "Policy Effective Date",
+          "locator": "#ho-enterAssurantValueEffective",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": "Please select valid date",
+          "dataPath": "EffectiveDate",
+          "type": "date",
+          "required": true,
+          "format": "MM-dd-y"
+        },
+        "enterAssurantValueExpiration": {
+          "label": "Policy Expiration Date",
+          "locator": "#ho-enterAssurantValueExpiration",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": "Please select valid date",
+          "dataPath": "ExpirationDate",
+          "type": "date",
+          "required": true,
+          "format": "MM-dd-y"
+        },
+        "selectFormsLabel": {
+          "label": "Binding Requirement",
+          "locator": "#ho-selectFormsLabel",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": "",
+          "type": "label",
+          "required": false
+        },
+        "signedCheckbox": {
+          "label": "",
+          "locator": "#ho-signedCheckbox",
+          "minLength": null,
+          "maxLength": null,
+          "values": [
+            {
+              "key": "signTrue",
+              "name": "signTrue",
+              "value": true
+            }
+          ],
+          "errorMessage": null,
+          "dataPath": "SignedApplication",
+          "type": "checkbox",
+          "required": false
+        },
+        "signedCheckboxLabel": {
+          "label": "Signed Application *",
+          "locator": "#ho-signedCheckboxLabel",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": "",
+          "type": "label",
+          "required": false
+        },
+        "diligentSearch": {
+          "label": "",
+          "locator": "#ho-diligentSearch",
+          "minLength": null,
+          "maxLength": null,
+          "values": [
+            {
+              "key": "deligentTrue",
+              "name": "deligentTrue",
+              "value": true
+            }
+          ],
+          "errorMessage": null,
+          "dataPath": "DiligentSearch",
+          "type": "checkbox",
+          "required": false
+        },
+        "diligentSearchLabel": {
+          "label": "Diligent Search Statement *",
+          "locator": "#ho-diligentSearchLabel",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": "",
+          "type": "label",
+          "required": false
+        },
+        "additional": {
+          "label": "",
+          "locator": "#ho-additional",
+          "minLength": null,
+          "maxLength": null,
+          "values": [
+            {
+              "key": "canopiusApd",
+              "name": "canopiusApd",
+              "value": true
+            }
+          ],
+          "errorMessage": null,
+          "dataPath": "AdditionalSubjectivity",
+          "type": "checkbox",
+          "required": false
+        },
+        "additionalLabel": {
+          "label": "Any additional subjectivities listed below *",
+          "locator": "#ho-additionalLabel",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": "",
+          "type": "label",
+          "required": false
+        },
+        "onDeclineRemarks": {
+          "label": "",
+          "locator": "#ho-onDeclineRemarks",
+          "minLength": null,
+          "maxLength": "500",
+          "values": null,
+          "errorMessage": "Please enter valid Remark",
+          "dataPath": "Subjectivity",
+          "type": "textarea",
+          "required": false
+        }
+      }
+    },
+    "bindrequestmodal": {
+      "bindRequestCard": {
+        "enterAssurantValueEffective": {
+          "label": "Policy Effective Date",
+          "locator": "#ho-enterAssurantValueEffective-request",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": "Please select valid date",
+          "dataPath": "EffectiveDate",
+          "type": "date",
+          "required": true,
+          "format": "MM-dd-y"
+        },
+        "enterAssurantValueExpiration": {
+          "label": "Policy Expiration Date",
+          "locator": "#ho-enterAssurantValueExpiration-request",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": "Please select valid date",
+          "dataPath": "ExpirationDate",
+          "type": "date",
+          "required": true,
+          "format": "MM-dd-y"
+        },
+        "selectFormsLabel": {
+          "label": "Binding Requirement",
+          "locator": "#ho-selectFormsLabel-request",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": "",
+          "type": "label",
+          "required": false
+        },
+        "signedCheckbox": {
+          "label": "",
+          "locator": "#ho-signedCheckbox-request",
+          "minLength": null,
+          "maxLength": null,
+          "values": [
+            {
+              "key": "signTrue",
+              "name": "signTrue",
+              "value": true
+            }
+          ],
+          "errorMessage": null,
+          "dataPath": "SignedApplication",
+          "type": "checkbox",
+          "required": false
+        },
+        "signedCheckboxLabel": {
+          "label": "Signed Application *",
+          "locator": "#ho-signedCheckboxLabel-request",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": "",
+          "type": "label",
+          "required": false
+        },
+        "diligentSearch": {
+          "label": "",
+          "locator": "#ho-diligentSearch-request",
+          "minLength": null,
+          "maxLength": null,
+          "values": [
+            {
+              "key": "deligentTrue",
+              "name": "deligentTrue",
+              "value": true
+            }
+          ],
+          "errorMessage": null,
+          "dataPath": "DiligentSearch",
+          "type": "checkbox",
+          "required": false
+        },
+        "diligentSearchLabel": {
+          "label": "Diligent Search Statement *",
+          "locator": "#ho-diligentSearchLabel-request",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": "",
+          "type": "label",
+          "required": false
+        },
+        "additional": {
+          "label": "",
+          "locator": "#ho-additional-request",
+          "minLength": null,
+          "maxLength": null,
+          "values": [
+            {
+              "key": "canopiusApd",
+              "name": "canopiusApd",
+              "value": true
+            }
+          ],
+          "errorMessage": null,
+          "dataPath": "AdditionalSubjectivity",
+          "type": "checkbox",
+          "required": false
+        },
+        "additionalLabel": {
+          "label": "Any additional subjectivities listed below *",
+          "locator": "#ho-additionalLabel-request",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": "",
+          "type": "label",
+          "required": false
+        },
+        "onDeclineRemarks": {
+          "label": "",
+          "locator": "#ho-onDeclineRemarks-request",
+          "minLength": null,
+          "maxLength": "500",
+          "values": null,
+          "errorMessage": "Please enter valid Remark",
+          "dataPath": "Subjectivity",
+          "type": "textarea",
+          "required": false
+        }
+      }
+    },
+    "declinebindrequest": {
+      "onPolicyBindHold": {
+        "onPolicyBindHoldRemarks": {
+          "label": "",
+          "locator": "#ho-onPolicyBindHoldRemarks",
+          "minLength": null,
+          "maxLength": "500",
+          "values": null,
+          "errorMessage": "Please enter valid Remark",
+          "dataPath": "Remark",
+          "type": "textarea",
+          "required": true
+        }
+      }
+    },
+    "holdbindrequest": {
+      "onPolicyBindHold": {
+        "onPolicyBindHoldRemarks": {
+          "label": "",
+          "locator": "#ho-onPolicyBindHoldRemarks-hold",
+          "minLength": null,
+          "maxLength": "500",
+          "values": null,
+          "errorMessage": "Please enter valid Remark",
+          "dataPath": "Remark",
+          "type": "textarea",
+          "required": true
+        }
+      }
+    },
+    "onholdmodal": {
+      "onholdremark": {
+        "enterOnHoldRemark": {
+          "label": "",
+          "locator": "#ho-enterOnHoldRemark",
+          "minLength": null,
+          "maxLength": "200",
+          "values": null,
+          "errorMessage": "Please enter valid Remark",
+          "dataPath": "Transaction.Remarks",
+          "type": "textarea",
+          "required": true
+        }
+      }
+    },
+    "startendorsementschema": {
+      "EndorsementLandingCard": {
+        "endorsementEffectiveDate": {
+          "label": "Endorsement Effective Date*",
+          "locator": "#ho-endorsementEffectiveDate-start",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": "Please enter valid Transaction Effective Date",
+          "dataPath": "Transaction.EffectiveDate",
+          "type": "date",
+          "required": true
+        },
+        "endorsementDescription": {
+          "label": "Endorsement Description*",
+          "locator": "#ho-endorsementDescription-start",
+          "minLength": null,
+          "maxLength": "500",
+          "values": null,
+          "errorMessage": "Please enter Description",
+          "dataPath": "Transaction.Reason",
+          "type": "text",
+          "required": true
+        }
+      }
+    },
+    "signdocumentsmodal": {
+      "signDocument": {
+        "signDocumentRemarks": {
+          "label": "",
+          "locator": "#ho-signDocumentRemarks",
+          "minLength": null,
+          "maxLength": "500",
+          "values": null,
+          "errorMessage": "Please enter valid Remark",
+          "dataPath": "Remark",
+          "type": "textarea",
+          "required": true
+        }
+      }
+    },
+    "bindIssueRenewal": {
+      "bindRequestCard": {
+        "enterAssurantValueEffective": {
+          "label": "Policy Effective Date",
+          "locator": "#ho-enterAssurantValueEffective-renewal",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": "Please select valid date",
+          "dataPath": "EffectiveDate",
+          "type": "date",
+          "required": true,
+          "format": "MM-dd-y"
+        },
+        "enterAssurantValueExpiration": {
+          "label": "Policy Expiration Date",
+          "locator": "#ho-enterAssurantValueExpiration-renewal",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": "Please select valid date",
+          "dataPath": "ExpirationDate",
+          "type": "date",
+          "required": true,
+          "format": "MM-dd-y"
+        },
+        "selectFormsLabel": {
+          "label": "Binding Requirement",
+          "locator": "#ho-selectFormsLabel-renewal",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": "",
+          "type": "label",
+          "required": false
+        },
+        "signedCheckbox": {
+          "label": "",
+          "locator": "#ho-signedCheckbox-renewal",
+          "minLength": null,
+          "maxLength": null,
+          "values": [
+            {
+              "key": "signTrue",
+              "name": "signTrue",
+              "value": true
+            }
+          ],
+          "errorMessage": null,
+          "dataPath": "SignedApplication",
+          "type": "checkbox",
+          "required": false
+        },
+        "signedCheckboxLabel": {
+          "label": "Signed Application *",
+          "locator": "#ho-signedCheckboxLabel-renewal",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": "",
+          "type": "label",
+          "required": false
+        },
+        "diligentSearch": {
+          "label": "",
+          "locator": "#ho-diligentSearch-renewal",
+          "minLength": null,
+          "maxLength": null,
+          "values": [
+            {
+              "key": "deligentTrue",
+              "name": "deligentTrue",
+              "value": true
+            }
+          ],
+          "errorMessage": null,
+          "dataPath": "DiligentSearch",
+          "type": "checkbox",
+          "required": false
+        },
+        "diligentSearchLabel": {
+          "label": "Diligent Search Statement *",
+          "locator": "#ho-diligentSearchLabel-renewal",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": "",
+          "type": "label",
+          "required": false
+        },
+        "additional": {
+          "label": "",
+          "locator": "#ho-additional-renewal",
+          "minLength": null,
+          "maxLength": null,
+          "values": [
+            {
+              "key": "canopiusApd",
+              "name": "canopiusApd",
+              "value": true
+            }
+          ],
+          "errorMessage": null,
+          "dataPath": "AdditionalSubjectivity",
+          "type": "checkbox",
+          "required": false
+        },
+        "additionalLabel": {
+          "label": "Any additional subjectivities listed below *",
+          "locator": "#ho-additionalLabel-renewal",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": "",
+          "type": "label",
+          "required": false
+        },
+        "onDeclineRemarks": {
+          "label": "",
+          "locator": "#ho-onDeclineRemarks-renewal",
+          "minLength": null,
+          "maxLength": "500",
+          "values": null,
+          "errorMessage": "Please enter valid Remark",
+          "dataPath": "Subjectivity",
+          "type": "textarea",
+          "required": false
+        }
+      }
+    },
+    "declineRenewal": {
+      "onDeclineRenewal": {
+        "onDeclineRenewalRemarks": {
+          "label": "",
+          "locator": "#ho-onDeclineRenewalRemarks",
+          "minLength": null,
+          "maxLength": "500",
+          "values": null,
+          "errorMessage": "Please enter valid Remark",
+          "dataPath": "Remark",
+          "type": "textarea",
+          "required": true
+        }
+      }
+    },
+    "nonRenewalmodal": {
+      "NonRenewApply": {
+        "quoteLeftDynamicContent": {
+          "label": "",
+          "locator": "#ho-quoteLeftDynamicContent-nonrenew",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": null,
+          "type": "dynamicContent",
+          "required": false
+        },
+        "onReason": {
+          "label": "Non-Renewals Reason*",
+          "locator": "#ho-onReason",
+          "minLength": null,
+          "maxLength": null,
+          "values": [
+            {
+              "value": "No longer meets UW Guidelines",
+              "label": "No longer meets UW Guidelines"
+            },
+            {
+              "value": "Non-Compliance with Guidelines",
+              "label": "Non-Compliance with Guidelines"
+            }
+          ],
+          "errorMessage": "Please select Non renew reason",
+          "dataPath": "reason",
+          "type": "search-dropdown",
+          "required": true
+        }
+      },
+      "NonRenewRevoke": {
+        "quoteLeftDynamicContent": {
+          "label": "",
+          "locator": "#ho-quoteLeftDynamicContent-nonrenew-revoke",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": null,
+          "type": "dynamicContent",
+          "required": false
+        },
+        "renewRevokeReason": {
+          "label": "Non-Renewals Reason*",
+          "locator": "#ho-renewRevokeReason",
+          "minLength": null,
+          "maxLength": null,
+          "values": [
+            {
+              "value": "Meets UW Guidelines",
+              "label": "Meets UW Guidelines"
+            },
+            {
+              "value": "In Compliance with Guidelines",
+              "label": "In Compliance with Guidelines"
+            }
+          ],
+          "errorMessage": "Please enter valid Reason",
+          "dataPath": "revokeReasosn",
+          "type": "search-dropdown",
+          "required": true
+        }
+      }
+    },
+    "renewalBindRequest": {
+      "bindRequestCard": {
+        "enterAssurantValueEffective": {
+          "label": "Policy Effective Date",
+          "locator": "#ho-enterAssurantValueEffective-renewalBind",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": "Please select valid date",
+          "dataPath": "EffectiveDate",
+          "type": "date",
+          "required": true,
+          "format": "MM-dd-y"
+        },
+        "enterAssurantValueExpiration": {
+          "label": "Policy Expiration Date",
+          "locator": "#ho-enterAssurantValueExpiration-renewalBind",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": "Please select valid date",
+          "dataPath": "ExpirationDate",
+          "type": "date",
+          "required": true,
+          "format": "MM-dd-y"
+        },
+        "selectFormsLabel": {
+          "label": "Binding Requirement",
+          "locator": "#ho-selectFormsLabel-renewalBind",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": "",
+          "type": "label",
+          "required": false
+        },
+        "signedCheckbox": {
+          "label": "",
+          "locator": "#ho-signedCheckbox-renewalBind",
+          "minLength": null,
+          "maxLength": null,
+          "values": [
+            {
+              "key": "signTrue",
+              "name": "signTrue",
+              "value": true
+            }
+          ],
+          "errorMessage": null,
+          "dataPath": "SignedApplication",
+          "type": "checkbox",
+          "required": false
+        },
+        "signedCheckboxLabel": {
+          "label": "Signed Application *",
+          "locator": "#ho-signedCheckboxLabel-renewalBind",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": "",
+          "type": "label",
+          "required": false
+        },
+        "diligentSearch": {
+          "label": "",
+          "locator": "#ho-diligentSearch-renewalBind",
+          "minLength": null,
+          "maxLength": null,
+          "values": [
+            {
+              "key": "deligentTrue",
+              "name": "deligentTrue",
+              "value": true
+            }
+          ],
+          "errorMessage": null,
+          "dataPath": "DiligentSearch",
+          "type": "checkbox",
+          "required": false
+        },
+        "diligentSearchLabel": {
+          "label": "Diligent Search Statement *",
+          "locator": "#ho-diligentSearchLabel-renewalBind",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": "",
+          "type": "label",
+          "required": false
+        },
+        "additional": {
+          "label": "",
+          "locator": "#ho-additional-renewalBind",
+          "minLength": null,
+          "maxLength": null,
+          "values": [
+            {
+              "key": "canopiusApd",
+              "name": "canopiusApd",
+              "value": true
+            }
+          ],
+          "errorMessage": null,
+          "dataPath": "AdditionalSubjectivity",
+          "type": "checkbox",
+          "required": false
+        },
+        "additionalLabel": {
+          "label": "Any additional subjectivities listed below *",
+          "locator": "#ho-additionalLabel-renewalBind",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": "",
+          "type": "label",
+          "required": false
+        },
+        "onDeclineRemarks": {
+          "label": "",
+          "locator": "#ho-onDeclineRemarks-renewalBind",
+          "minLength": null,
+          "maxLength": "500",
+          "values": null,
+          "errorMessage": "Please enter valid Remark",
+          "dataPath": "Subjectivity",
+          "type": "textarea",
+          "required": false
+        }
+      }
+    },
+    "ondeclinereferralmodal": {
+      "onDeclineNotes": {
+        "quoteLeftDynamicContent": {
+          "label": "",
+          "locator": "#ho-quoteLeftDynamicContent-decline",
+          "minLength": null,
+          "maxLength": null,
+          "values": null,
+          "errorMessage": null,
+          "dataPath": null,
+          "type": "dynamicContent",
+          "required": false
+        },
+        "onDeclineRemarks": {
+          "label": "",
+          "locator": "#ho-onDeclineRemarks-decline",
+          "minLength": null,
+          "maxLength": "500",
+          "values": null,
+          "errorMessage": "Please enter valid Remark",
+          "dataPath": "Remark",
+          "type": "textarea",
+          "required": true
+        }
+      }
+    },
+    "onholdendmodal": {
+      "onHoldEndNotes": {
+        "onHoldEndRemarks": {
+          "label": "",
+          "locator": "#ho-onHoldEndRemarks",
+          "minLength": null,
+          "maxLength": "500",
+          "values": null,
+          "errorMessage": "Please enter valid Remark",
+          "dataPath": "onHoldRemarks",
+          "type": "textarea",
+          "required": true
+        }
+      }
+    },
+    "rejectendmodal": {
+      "rejectEndNotes": {
+        "rejectEndRemarks": {
+          "label": "",
+          "locator": "#ho-rejectEndRemarks",
+          "minLength": null,
+          "maxLength": "500",
+          "values": null,
+          "errorMessage": "Please enter valid Remark",
+          "dataPath": "rejectRemarks",
+          "type": "textarea",
+          "required": true
+        }
+      }
+    }
+  }
+ 
+}

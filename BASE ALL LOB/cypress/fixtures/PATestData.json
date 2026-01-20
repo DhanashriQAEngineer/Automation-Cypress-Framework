@@ -1,0 +1,32 @@
+{
+  "testScenarios": {
+    "newQuote": {
+      "vehicleDetails": {
+        "vin": "1HGBH41JXMN109186",
+        "year": "2023",
+        "make": "Honda",
+        "model": "Accord",
+        "trim": "EX-L"
+      },
+      "driverDetails": {
+        "firstName": "John",
+        "lastName": "Doe",
+        "dateOfBirth": "1990-01-15",
+        "licenseNumber": "D1234567",
+        "licenseState": "TX"
+      },
+      "coverage": {
+        "bodilyInjury": "100/300",
+        "propertyDamage": "50",
+        "comprehensive": true,
+        "collision": true
+      }
+    },
+    "existingPolicy": {
+      "policyNumber": "PA-456789123",
+      "effectiveDate": "2024-01-01",
+      "expirationDate": "2025-01-01"
+    }
+  }
+}
+

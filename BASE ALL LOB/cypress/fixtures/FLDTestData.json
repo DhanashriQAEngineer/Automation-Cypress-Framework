@@ -1,0 +1,27 @@
+{
+  "testScenarios": {
+    "newQuote": {
+      "propertyAddress": {
+        "street": "456 Ocean Drive",
+        "city": "Miami",
+        "state": "FL",
+        "zipCode": "33101"
+      },
+      "propertyDetails": {
+        "floodZone": "AE",
+        "elevationCertificate": true,
+        "basement": false
+      },
+      "coverage": {
+        "buildingCoverage": "300000",
+        "contentsCoverage": "100000"
+      }
+    },
+    "existingPolicy": {
+      "policyNumber": "FLD-987654321",
+      "effectiveDate": "2024-01-01",
+      "expirationDate": "2025-01-01"
+    }
+  }
+}
+

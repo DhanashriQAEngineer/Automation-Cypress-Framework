@@ -1,0 +1,36 @@
+{
+  "baseData": {
+    "vehicleInfo": {
+      "vin": "1HGCM82633A123456",
+      "year": "2020",
+      "make": "Honda",
+      "model": "Accord",
+      "trim": "EX",
+      "mileage": "45000"
+    },
+    "driverInfo": {
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "dateOfBirth": "1985-06-15",
+      "gender": "F",
+      "maritalStatus": "Married",
+      "licenseNumber": "D123456789",
+      "licenseState": "FL"
+    },
+    "coverage": {
+      "bodilyInjury": "25/50",
+      "propertyDamage": "25",
+      "uninsuredMotorist": "25/50",
+      "comprehensive": "500",
+      "collision": "500"
+    },
+    "contactInfo": {
+      "address": "456 Oak Ave",
+      "city": "Somewhere",
+      "state": "FL",
+      "zipCode": "67890",
+      "phone": "555-987-6543",
+      "email": "jane.smith@example.com"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "flood": {
+    "quotePage": {
+      "propertyAddress": {
+        "street": "#fld-property-street",
+        "city": "#fld-property-city",
+        "state": "#fld-property-state",
+        "zipCode": "#fld-property-zip"
+      },
+      "propertyDetails": {
+        "floodZone": "#fld-flood-zone",
+        "elevationCertificate": "#fld-elevation-cert",
+        "basement": "#fld-basement"
+      },
+      "coverage": {
+        "buildingCoverage": "#fld-building-coverage",
+        "contentsCoverage": "#fld-contents-coverage"
+      },
+      "buttons": {
+        "continue": "#fld-continue-btn",
+        "getQuote": "#fld-get-quote-btn",
+        "save": "#fld-save-btn"
+      }
+    },
+    "policyPage": {
+      "policyNumber": "#fld-policy-number",
+      "effectiveDate": "#fld-effective-date",
+      "expirationDate": "#fld-expiration-date"
+    }
+  }
+}
+

@@ -1,0 +1,132 @@
+{
+  "quoteLanding": {
+    "agencyDetails": {
+      "agencydetails": "D Test Agency"
+    },
+    "agentDetails": {
+      "agentdetails": "Dhanashri Agent"
+    },
+    "underwriterDetails": {
+      "underwriterdetails": ""
+    },
+    "renewalAccountDetails": {
+      "renewalAccount": "no",
+      "expiringPolicynNo": "Pvut5G8K48dwiPNANtcPXuejdTJMYoQ0gz0v9GztY7C3GVmSeL9xiVlNjC0ZC",
+      "renewalTerm": "HAuYjGsc",
+      "carrierID": "OZGFI4rEg8mTRpwo2aDFV6NrS6SVLQg1OUnUzr0LEtGjfNEfk4R9G4aqzSvP7c6w2hKbbSVqQSShEX5bThEAneLxzeW7isIU1oodwBhXgJjhXjnpRYDokv2ueS46t1QnpcYmS6HEfmv5XHfnin1C7YBztTZjv5M8XRrhYPBc5Q12ELs0WLp6VysH7qjKSp2jL6Mc3"
+    },
+    "AddressQuickSearch": {
+      "GoogleSearch": "no",
+      "GoogleAddress": "18 Valley View Road, Cherry Hill, NJ 08034",
+      "Street Address 1": "500 Park Blvd",
+      "Street Address 2": "Unit 3",
+      "City": "Edison",
+      "State": "NJ",
+      "Zip": "32592"
+    }
+  },
+  "quickQuoteInfo": {
+    "googleMapCard": {
+      "quoteLeftDynamicContent": ""
+    },
+    "agencyUnderwriterDetails": {
+      "agencydetails": "",
+      "agentdetails": "",
+      "underwriterdetails": "Mark"
+    },
+    "primaryPolicyHolder": {
+      "firstName": "",
+      "middleName": "",
+      "lastName": "",
+      "DOB": "",
+      "llcType": "LLC",
+      "llcName": "",
+      "isPropertyLLC": false
+    },
+    "basicDetails": {
+      "occupancyType": "",
+      "yearBuilt": "",
+      "areaSQFT": 0,
+      "protectionClass": "",
+      "coverageA": 0
+    },
+    "riskDetails": {
+      "constructionType": "Frame",
+      "fireAlarm": "None",
+      "burglarAlarm": "None",
+      "sprinklerSystem": "No",
+      "fireScore": "low",
+      "brushFire": 0
+    },
+    "claimsDetails": {
+      "claimsDetails": "0"
+    },
+    "ClaimDetails": {
+      "claimsLabel": "",
+      "claimsDateofLoss": "",
+      "claimsAmountPaid": 0,
+      "claimsTypeOfIncident": "Fire",
+      "claimstatus": "0",
+      "claimdesc": ""
+    }
+  },
+  "quickQuoteRating": {
+    "sectionICoverage": {
+      "disabledCoverageA": 0,
+      "coverageB": 0,
+      "coverageC": 0,
+      "coverageD": 0
+    },
+    "sectionIICoverage": {
+      "coverageE": 0,
+      "coverageF": 0
+    }
+  },
+  "application": {
+    "policyholder": {
+      "personalDetails": {
+        "firstName": "",
+        "middleName": "",
+        "lastName": "",
+        "applicantDOB": "01/01/2024",
+        "occupation": "",
+        "applicantEmployerName": "",
+        "llcType": "LLC",
+        "llcName": "",
+        "isPropertyLLC": false
+      },
+      "insuredContactDetails": {
+        "insuredNumber": "(555) 123-4567",
+        "insuredEmailAddress": "test@example.com",
+        "isMailingSame": false,
+        "insuredAccountAddress": {
+          "AddressLine1": "",
+          "AddressLine2": "",
+          "City": "",
+          "State": "",
+          "Zip": ""
+        }
+      },
+      "secondaryPolicyHolderDetails": {
+        "hasJointPolicyHolder": false
+      }
+    },
+    "property": {
+      "basicDetails": {
+        "addressLine1": "",
+        "addressLine2": "",
+        "County": "",
+        "manualCity": "",
+        "manualState": "",
+        "manualZip": ""
+      }
+    },
+    "policyDetails": {
+      "lobType": "HO3",
+      "occupancyType": "Primary"
+    }
+  },
+  "primaryPolicyHolder": {
+    "firstName": "8l4PFzq76Xzb5cPXvXR5cWd9m4XXloGFmGjJ3RrB2gb4klDHpHEPHbmVWGcdfOCIICJiFAz0yjdNT7RDyGW4Y4a7Kz6xhhOhKKRvK0PACK"
+  }
+}
